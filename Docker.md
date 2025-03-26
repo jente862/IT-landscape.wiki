@@ -7,3 +7,10 @@ Docker is een tool dat gebruikt wordt
 Wip
 
 ## Basiscommando’s 
+wip
+
+## Docker compose
+wip
+
+## Docker file
+wip
