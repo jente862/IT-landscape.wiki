@@ -4,3 +4,6 @@ Docker is een tool dat gebruikt wordt
 
 
 ## Docker instalatie gids
+Wip
+
+## Basiscommando’s 
