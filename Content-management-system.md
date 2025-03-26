@@ -1,4 +1,6 @@
 # Drupal
+## Wat is drupal?
+Drupal is een cms waar je dynamishe websites mee kan maken
 
 ## Waarom ik voor drupal gekozen heb
 Ik heb voor drupal gekozen omdat het een van de grotere cms's is dat is goed omdat dat betekent dat er ook een groote community is waardoor als ik een probleem zou hebben makkelijker een oplossing kan vinden, maar ook omdat er veel add ons zijn die gemaakt zijn door die zelvde community.
