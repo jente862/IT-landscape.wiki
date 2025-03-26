@@ -1,6 +1,6 @@
 # Docker
 ## Wat is docker?
-Docker is een tool dat gebruikt wordt
+Docker is een open-source platform waarmee je apps in...
 
 
 ## Docker instalatie gids
