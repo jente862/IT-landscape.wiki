@@ -4,6 +4,10 @@
 
 Docker is een open-source platform waarmee je apps in...
 
+## Waarom wordt docker gebruikt?
+
+Docker wordt gebruikt voor aplicaties te bouwen
+
 
 ## Docker instalatie gids windows
 
