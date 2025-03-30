@@ -1,9 +1,12 @@
 # Docker
+
 ## Wat is docker?
+
 Docker is een open-source platform waarmee je apps in...
 
 
 ## Docker instalatie gids
+
 Als u docker wilt installeren gaat u eerst naar de website zelf willen gaan via deze link (https://www.docker.com/products/docker-desktop/)
 als u op de link klikt ziet u normaal gezien dit
 
@@ -28,10 +31,13 @@ Klik op de OS waar u laptop/pc over beschikt
 
 
 ## Basiscommando’s 
+
 wip
 
 ## Docker compose
+
 wip
 
 ## Docker file
+
 wip
