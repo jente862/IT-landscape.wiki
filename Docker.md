@@ -5,7 +5,7 @@
 Docker is een open-source platform waarmee je apps in...
 
 
-## Docker instalatie gids
+## Docker instalatie gids windows
 
 Als u docker wilt installeren gaat u eerst naar de website zelf willen gaan via deze link (https://www.docker.com/products/docker-desktop/)
 als u op de link klikt ziet u normaal gezien dit
@@ -31,7 +31,7 @@ Klik op de OS waar u laptop/pc over beschikt
 ![afbeelding](https://github.com/user-attachments/assets/972f024f-be9b-4d69-8973-62dca6a7f2dd)
 
 klik op het eerste
-
+de download kan even duren 
 
 
 ## Basiscommando’s 
