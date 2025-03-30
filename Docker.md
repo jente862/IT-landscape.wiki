@@ -37,6 +37,12 @@ de download kan even duren
 
 Herstart je pc eens het installeren gedaan is
 
+na dat je pc is herstart gaat docker normaal direct een aan gaan je hoeft niets aan te passes alles wat docker aanbied is de correcte optie
+
+![afbeelding](https://github.com/user-attachments/assets/c7314b57-c409-44e8-80a6-9bdc75f7d9b6)
+
+Log je opniew in
+
 
 ## Basiscommando’s 
 
