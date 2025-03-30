@@ -30,7 +30,7 @@ Klik op de OS waar u laptop/pc over beschikt
 
 ![afbeelding](https://github.com/user-attachments/assets/972f024f-be9b-4d69-8973-62dca6a7f2dd)
 
-klik op het eerste
+klik op het eerste, 
 de download kan even duren 
 
 
