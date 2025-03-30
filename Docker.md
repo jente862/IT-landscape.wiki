@@ -33,6 +33,10 @@ Klik op de OS waar u laptop/pc over beschikt
 klik op het eerste, 
 de download kan even duren 
 
+![afbeelding](https://github.com/user-attachments/assets/5b585faf-61cf-4516-9d60-4e5e1c3e73d2)
+
+Herstart je pc eens het installeren gedaan is
+
 
 ## Basiscommando’s 
 
