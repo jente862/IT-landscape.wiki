@@ -6,7 +6,7 @@ Docker is een open-source softwareplatform voor het ontwikkelen, verzenden en dr
 
 ## Waarom wordt docker gebruikt?
 
-Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicaties sneller te maken en af te ronden, en omdat het op verschillende systemen consistent draait. Maar er zijn natuurlijk ook andere redenen waarom Docker gebruikt wordt. Docker-containers kunnen overal draaien, van laptops tot servers. Elke applicatie draait in zijn eigen container, wat goed is omdat er zo geen conflicten kunnen ontstaan. Ook kun je snel van versie wisselen, wat handig is voor het testen of als er iets misgaat. Bovendien gaat het verplaatsen van de container makkelijk; zo kun je bijvoorbeeld iets testen op je laptop en het daarna weer naar de server verplaatsen.
+Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicaties sneller te maken en af te ronden, en omdat het op verschillende systemen consistent draait. Maar er zijn natuurlijk ook andere redenen waarom Docker gebruikt wordt. Docker-containers kunnen overal draaien, van laptops tot servers. Elke applicatie draait in zijn eigen container, wat goed is omdat er zo geen conflicten kunnen ontstaan. Ook kun je snel van versie wisselen, wat handig is voor het testen of als er iets misgaat. Bovendien gaat het verplaatsen van de container makkelijk; zo kun je bijvoorbeeld iets testen op je laptop en het daarna weer naar de server verplaatsen. De images die docker gebruikt maakt het ook snell om aplicaties te starten en weg te doen zonder je de software moet instaleren.
 
 ## Docker instalatie gids windows
 
