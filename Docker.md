@@ -83,7 +83,11 @@ even kort uitleg over hoe deze command werkt.
 
 ![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
 
-Commando eens uitgevoerd
+het resultaat van het command eens uitgevoerd je kan nu als je naar de docker desktop app gaat zien dat er een image is gemaakt genaamd welkom-to-docker.
+
+![image](https://github.com/user-attachments/assets/e75c3aa1-5bb9-4183-affc-9e9e4d431e08)
+
+resultaat van de command.
 
 * container maken op basis van image
 
@@ -93,10 +97,6 @@ docker run -it <ImageName> maakt een nieuwe Docker-container op basis van de opg
 de it in deze command combineert 2 vlaggen
 * i Houdt de standaard input open, zodat je interactief met de container kunt werken.
 * t Maakt een soort terminal aan, zodat je een terminal krijgt om in de container te werken.
-
-
-
-het resultaat van het command eens uitgevoerd
 
 Dit commando draait de container en opent een interactieve sessie, waarbij je in de container kunt werken alsof je op een normale machine zit. Als je geen -it gebruikt, zal de container normaal op de achtergrond draaien zonder interactie.
 
