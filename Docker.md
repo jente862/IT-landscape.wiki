@@ -75,6 +75,11 @@ switch naar de project directory waar deze repository zich bevind met deze cd we
 
 ![image](https://github.com/user-attachments/assets/74ac3cdf-be95-4828-ad17-8754c03ecc10)
 
+met docker build -t welcome-to-docker . kunnen we nu onze image maken
+even kort uitleg over hoe deze command werkt.
+-vlaggen
+* -t geeft de naam aan je image
+* . zorgt ervoor dat docker weet waar het de image kan vinden
 
 * container maken op basis van image
 
@@ -84,6 +89,10 @@ docker run -it <ImageName> maakt een nieuwe Docker-container op basis van de opg
 de it in deze command combineert 2 vlaggen
 * i Houdt de standaard input open, zodat je interactief met de container kunt werken.
 * t Maakt een soort terminal aan, zodat je een terminal krijgt om in de container te werken.
+
+![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
+
+het resultaat van het command eens uitgevoerd
 
 Dit commando draait de container en opent een interactieve sessie, waarbij je in de container kunt werken alsof je op een normale machine zit. Als je geen -it gebruikt, zal de container normaal op de achtergrond draaien zonder interactie.
 
