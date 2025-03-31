@@ -96,6 +96,14 @@ het resultaat van het command eens uitgevoerd
 
 Dit commando draait de container en opent een interactieve sessie, waarbij je in de container kunt werken alsof je op een normale machine zit. Als je geen -it gebruikt, zal de container normaal op de achtergrond draaien zonder interactie.
 
+![image](https://github.com/user-attachments/assets/04aacf97-5265-46bf-a4f3-abf1cd3af438)
+
+hier kan je de error negeren 
+
+![image](https://github.com/user-attachments/assets/beabcb6a-248a-49b3-a16a-36f92f2814e7)
+
+command zonder de -it 
+
 
 ## Docker compose
 
