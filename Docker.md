@@ -123,6 +123,12 @@ Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een co
 
 Resultaat van het uitgevoerde command. let well op dat je geen container kan verwijderen als de container niet gestopt is.
 
+### Links
+
+Er zijn nog veel andere commands die ja kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitlegg kan vinden over commands
+
+* https://docs.docker.com/get-started/docker_cheatsheet.pdf een cheatsheet voor de meest gebruikte commands.
+* https://docs.docker.com/reference/cli/docker/ voor een in depth uitleg over all de commands en de mogelijkheden ervan.
 
 
 ## Docker compose
