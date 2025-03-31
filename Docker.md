@@ -55,7 +55,16 @@ als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
 
 ## Basiscommando’s 
 
-wip
+Docker heeft nog all veen commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
+all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
+
+* docker help 
+![afbeelding](https://github.com/user-attachments/assets/bde78b10-5b3b-4df7-af9c-52944ef072ae)
+docker help is een zeer handige command die een groot deel de commands toont maar ook je docker versie en nog veel meer. Dit is handig voor te weten wat er in docker is.
+
+
+
+
 
 ## Docker compose
 
