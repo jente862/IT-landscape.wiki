@@ -119,6 +119,12 @@ Resultaat van het uitgevoerde command. let well op dat je geen image kan verwijd
 
 Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een container verwijderen is heel makelijk. Met deze command docker rm <container_name> kan je een container verwijderen met de naam dat je gegeven hebt. de rm staat voor remove
 
+![afbeelding](https://github.com/user-attachments/assets/35060d84-006f-4ff5-a526-7e1157b0e7da)
+
+Resultaat van het uitgevoerde command. let well op dat je geen container kan verwijderen als de container niet gestopt is.
+
+
+
 ## Docker compose
 
 wip
