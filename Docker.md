@@ -81,6 +81,10 @@ even kort uitleg over hoe deze command werkt.
 * -t geeft de naam aan je image
 * . zorgt ervoor dat docker weet waar het de image kan vinden
 
+![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
+
+Commando eens uitgevoerd
+
 * container maken op basis van image
 
 ![image](https://github.com/user-attachments/assets/63277d88-925e-4ea9-b7ad-ef34336b2db6)
@@ -90,7 +94,7 @@ de it in deze command combineert 2 vlaggen
 * i Houdt de standaard input open, zodat je interactief met de container kunt werken.
 * t Maakt een soort terminal aan, zodat je een terminal krijgt om in de container te werken.
 
-![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
+
 
 het resultaat van het command eens uitgevoerd
 
