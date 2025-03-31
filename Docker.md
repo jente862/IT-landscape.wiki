@@ -108,12 +108,16 @@ command zonder de -it
 
 ### Image verwijderen
 
-Als je een image maakt will je die natuurlijk niet voor altijd bij houden. Een image verwijderen is heel makelijk  met deze command docker rmi <image_name>
-kan je image verwijderen met de naam dat je gegeven hebt.
+Als je een image maakt will je die natuurlijk niet voor altijd bij houden. Een image verwijderen is heel makelijk. Met deze command docker rmi <image_name>
+kan je image verwijderen met de naam dat je gegeven hebt. De rmi in de command staat voor remove image.
 
 ![image](https://github.com/user-attachments/assets/c3aec448-1986-42b5-a923-4dd532e64936)
 
 Resultaat van het uitgevoerde command. let well op dat je geen image kan verwijderen als er nog een container aan het draaien is.
+
+### Container verwijderen
+
+Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een container verwijderen is heel makelijk. Met deze command docker rm <container_name> kan je een container verwijderen met de naam dat je gegeven hebt. de rm staat voor remove
 
 ## Docker compose
 
