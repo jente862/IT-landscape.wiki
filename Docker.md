@@ -106,6 +106,14 @@ hier kan je de error negeren
 
 command zonder de -it 
 
+### Image verwijderen
+
+Als je een image maakt will je die natuurlijk niet voor altijd bij houden. Een image verwijderen is heel makelijk  met deze command docker rmi <image_name>
+kan je image verwijderen met de naam dat je gegeven hebt.
+
+![image](https://github.com/user-attachments/assets/c3aec448-1986-42b5-a923-4dd532e64936)
+
+Resultaat van het uitgevoerde command.
 
 ## Docker compose
 
