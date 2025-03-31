@@ -81,7 +81,7 @@ even kort uitleg over hoe deze command werkt.
 
 ![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
 
-het resultaat van het command eens uitgevoerd je kan nu als je naar de docker desktop app gaat zien dat er een image is gemaakt genaamd welkom-to-docker.
+het resultaat van het command eens uitgevoerd kan je nu als je naar de docker desktop app gaat zien dat er een image is gemaakt genaamd welkom-to-docker.
 
 ![image](https://github.com/user-attachments/assets/e75c3aa1-5bb9-4183-affc-9e9e4d431e08)
 
