@@ -87,7 +87,7 @@ het resultaat van het command eens uitgevoerd je kan nu als je naar de docker de
 
 resultaat van de command.
 
-### container maken op basis van image
+### container maken op basis van een bestaande image
 
 ![image](https://github.com/user-attachments/assets/63277d88-925e-4ea9-b7ad-ef34336b2db6)
 
