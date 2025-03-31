@@ -58,13 +58,13 @@ als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
 Docker heeft nog all veen commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
 all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
 
-* docker help 
+### docker help 
 
 ![afbeelding](https://github.com/user-attachments/assets/bde78b10-5b3b-4df7-af9c-52944ef072ae)
 
 docker help is een zeer handige command die een groot deel de commands toont maar ook je docker versie en nog veel meer. Dit is handig voor te weten wat er in docker is.
 
-* Een image maken
+### Een image maken
 
 Voor een image te maken hebben we eerst een repository nodig.
 
@@ -89,7 +89,7 @@ het resultaat van het command eens uitgevoerd je kan nu als je naar de docker de
 
 resultaat van de command.
 
-* container maken op basis van image
+### container maken op basis van image
 
 ![image](https://github.com/user-attachments/assets/63277d88-925e-4ea9-b7ad-ef34336b2db6)
 
