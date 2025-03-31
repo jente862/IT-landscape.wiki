@@ -130,6 +130,20 @@ Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websit
 * https://docs.docker.com/get-started/docker_cheatsheet.pdf Een cheatsheet voor de meest gebruikte commands.
 * https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
 
+### Image searchen en pullen
+
+Een docker container heeft een image nodig en docker hub staat gelukkig vol met images met de command docker search <image_name> kan je makkelijk een image opzoeken via de terminal
+
+![afbeelding](https://github.com/user-attachments/assets/2b8a6d02-0213-46c1-a188-edb58d76b9d7) 
+![afbeelding](https://github.com/user-attachments/assets/ed85eaf9-c613-4702-9ed5-54b84c238a3e)
+
+
+In de screenshots hierboven kunnen we zien dat in screenshot 1 er geen image met de naam gevonden is maar in screenshot 2 well.
+Eenmaal je een image hebt gevonden dat je wilt gebruiken kan je deze ook pullen om ze zelf te kunnen gebruiken met het comando docker pull <image_name>
+
+![afbeelding](https://github.com/user-attachments/assets/f122941b-d83d-4847-be85-906cff011077)
+
+In de screenshot wordt getoond dat het image succesvol is gepulled en klaar is voor gebruik. Zodra de image gedownload is kan het gebruikt worden om container aan te maken
 
 ## Docker compose
 
