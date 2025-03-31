@@ -113,7 +113,7 @@ kan je image verwijderen met de naam dat je gegeven hebt.
 
 ![image](https://github.com/user-attachments/assets/c3aec448-1986-42b5-a923-4dd532e64936)
 
-Resultaat van het uitgevoerde command.
+Resultaat van het uitgevoerde command. let well op dat je geen image kan verwijderen als er nog een container aan het draaien is.
 
 ## Docker compose
 
