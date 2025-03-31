@@ -64,8 +64,19 @@ all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hier
 
 docker help is een zeer handige command die een groot deel de commands toont maar ook je docker versie en nog veel meer. Dit is handig voor te weten wat er in docker is.
 
+* container maken op basis van image
 
+![image](https://github.com/user-attachments/assets/63277d88-925e-4ea9-b7ad-ef34336b2db6)
 
+docker run -it <ImageName> maakt een nieuwe Docker-container op basis van de opgegeven image en start deze container interactief.
+
+    * it: Deze vlaggen combineren twee opties:
+
+        * i Houdt de standaard input open, zodat je interactief met de container kunt werken.
+
+        * t Maakt een pseudo-terminal aan, zodat je een terminal krijgt om in de container te werken.
+
+Dit commando draait de container en opent een interactieve sessie, waarbij je in de container kunt werken alsof je op een normale machine zit. Als je geen -it gebruikt, zal de container normaal op de achtergrond draaien zonder interactie.
 
 
 ## Docker compose
