@@ -125,10 +125,10 @@ Resultaat van het uitgevoerde command. let well op dat je geen container kan ver
 
 ### Links
 
-Er zijn nog veel andere commands die ja kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitlegg kan vinden over commands
+Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitleg kan vinden over de docker commands
 
-* https://docs.docker.com/get-started/docker_cheatsheet.pdf een cheatsheet voor de meest gebruikte commands.
-* https://docs.docker.com/reference/cli/docker/ voor een in depth uitleg over all de commands en de mogelijkheden ervan.
+* https://docs.docker.com/get-started/docker_cheatsheet.pdf Een cheatsheet voor de meest gebruikte commands.
+* https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
 
 
 ## Docker compose
