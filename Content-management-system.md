@@ -9,12 +9,12 @@ Ik heb voor drupal gekozen omdat het een van de grotere cms's is dat is goed omd
 Het is natuurlijk ook fijn dat drupal door een belg is gemaakt.
 
 een aantal websites dat drupal gebruiken waar je waarshijnlijk van hebt gehoord.
-* https://www.nasa.gov/
-* https://www.tesla.com/
-* https://www.emmys.com/
-* https://www.ox.ac.uk/
+*  [Nasa](https://www.nasa.gov/)
+* [Tesla](https://www.tesla.com/)
+* [Emmys](https://www.emmys.com/)
+* [Oxford](https://www.ox.ac.uk/)
 
-Fun fact de website van ucll is ook gemaakt in drupal!!
+Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!!
 
 ## Opstart instructies
 wip
