@@ -6,7 +6,7 @@ MongoDB is een opensource document georienteerde noSql database. MongoDB slaat g
 
 ## Voordelen van een noSQL database
 
-Het voordeel aan een noSQL database is dat het meer dan gewoon SQL sommige noSQl databases zijn sneller bijvoorbeeld dan een normale SQL database
+Het voordeel aan een noSQL database is dat het meer dan gewoon SQL is. sommige noSQl databases zijn sneller dan een normale SQL database. maar ook meer shaalbaar en flexibel wat voor een betere prestaties zorgen. Ook is een noSQl simpeler er zijn bijvoorbeeld geen joins dit doen we door gegevens in een document op te slaan.
 
 ## Instalatie gids
 wip
