@@ -67,10 +67,12 @@ docker help is een zeer handige command die een groot deel de commands toont maa
 * Een image maken
 
 Voor een image te maken hebben we eerst een repository nodig.
+
 ![image](https://github.com/user-attachments/assets/f2fe00b7-9492-404b-92a7-73a8f67da434)
 
 gebruik het git clone https://github.com/docker/welcome-to-docker command om de repository aan te maken voor de tutorial
 switch naar de project directory waar deze repository zich bevind met deze cd welcome-to-docker command.
+
 ![image](https://github.com/user-attachments/assets/74ac3cdf-be95-4828-ad17-8754c03ecc10)
 
 
