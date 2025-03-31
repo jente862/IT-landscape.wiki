@@ -2,7 +2,7 @@
 
 ## Wat is MongoDB?
 
-MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur (BSON) hebben.
+MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur ([BSON](https://nl.wikipedia.org/wiki/BSON)) hebben.
 
 ## Voordelen van een noSQL database
 
