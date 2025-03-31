@@ -1,7 +1,7 @@
 # Drupal
 ## Wat is drupal?
 
-Drupal is een open-source Content Management Systeem (CMS) waar je dynamishe websites mee kan maken.
+Drupal is een open-source Content Management Systeem ([CMS](https://nl.wikipedia.org/wiki/Contentmanagementsysteem)) waar je dynamishe websites mee kan maken.
 
 ## Waarom ik voor drupal gekozen heb
 
