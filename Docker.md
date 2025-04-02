@@ -149,6 +149,6 @@ In de screenshot wordt getoond dat het image succesvol is gepulled en klaar is v
 
 wip
 
-## Docker file
+## Wat is een docker file?
 
-wip
+Een Dockerfile is waar alles mee begint in Docker. Een Dockerfile is eigenlijk gewoon een tekstbestand waarin staat wat er moet gebeuren om de image te maken. Het resultaat van het bouwen van een Dockerfile is een Docker-image, en op basis van die image kan een container worden gedraaid.
