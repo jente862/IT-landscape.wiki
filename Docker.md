@@ -127,13 +127,6 @@ Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een co
 
 Resultaat van het uitgevoerde command. let well op dat je geen container kan verwijderen als de container niet gestopt is.
 
-### Links
-
-Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitleg kan vinden over de docker commands
-
-* https://docs.docker.com/get-started/docker_cheatsheet.pdf Een cheatsheet voor de meest gebruikte commands.
-* https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
-
 ### Image searchen en pullen
 
 Een docker container heeft een image nodig en docker hub staat gelukkig vol met images met de command docker search <image_name> kan je makkelijk een image opzoeken via de terminal
@@ -148,6 +141,13 @@ Eenmaal je een image hebt gevonden dat je wilt gebruiken kan je deze ook pullen 
 ![afbeelding](https://github.com/user-attachments/assets/f122941b-d83d-4847-be85-906cff011077)
 
 In de screenshot wordt getoond dat het image succesvol is gepulled en klaar is voor gebruik. Zodra de image gedownload is kan het gebruikt worden om container aan te maken
+
+### Links
+
+Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitleg kan vinden over de docker commands
+
+* https://docs.docker.com/get-started/docker_cheatsheet.pdf Een cheatsheet voor de meest gebruikte commands.
+* https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
 
 ## Docker compose
 
