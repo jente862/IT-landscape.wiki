@@ -57,7 +57,7 @@ als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
 
 ## Basiscommando’s 
 
-Docker heeft nog all veen commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
+Docker heeft nog all veel commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
 all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
 
 ### docker help 
