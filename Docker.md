@@ -185,3 +185,33 @@ Dit is de versie van node dat we gaan gebruiken. Ik gebruik versie 18 omdat dit 
 ![afbeelding](https://github.com/user-attachments/assets/d5b50ed8-69a1-4e17-9c54-1ee81a6bec25)
 
 Hier geef je de naam in van jouw workdirectory AKA de naam dat je aan je folder hebt gegeven waar je app in staat. In mijn geval is dit school-stuff.
+
+**Regel 3**
+
+![afbeelding](https://github.com/user-attachments/assets/e8149cf6-4d26-4180-9824-7daaec67b968)
+
+Hier geef je all de depenencys dat in je app zitten. Dit doen we omdat we als we een container runnen deze niet via de comand line in kunnen geven en omdat het ook ons tijd bespaart. 
+
+**Regel 4**
+
+![afbeelding](https://github.com/user-attachments/assets/68a3fd4b-437b-485a-a5be-ee701a385c33)
+
+Deze regel zorgt ervoor dat Node.js word geeinstaleerd want zonder node.js gaatt de app ook niet kunnen runnen natuurlijk.
+
+**Regel 5**
+
+![afbeelding](https://github.com/user-attachments/assets/208d15c3-a1ab-467d-a596-a600fc8513ce)
+
+Dit kopieert all de bestanden dat in je app zit en gooit deze mee in de container.
+
+**Regel 6**
+
+![afbeelding](https://github.com/user-attachments/assets/d3b833b1-17e3-479d-9b1c-e6ad869d7478)
+
+Hier geef je de poort in dat je app gebruikt in mijn voorbeeld is dit 2025 maar dat kan voor iedereen anders zijn kijk dit zeker na!!
+
+**Regel 7**
+
+![afbeelding](https://github.com/user-attachments/assets/b98261ec-9c5c-4d27-8c51-c82f46b3a083)
+
+Deze regel zorgt ervoor dat als je de container runt de applicatie ook meteen opstart door in je cmd (comandline) "start" in te geven wat een basis comand is in node.js dat ervoor zorgt dat je app gaat runnen.
