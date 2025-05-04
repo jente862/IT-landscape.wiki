@@ -12,7 +12,14 @@ Het voordeel aan een noSQL database (zoals mongoDB) is dat het meer dan gewoon S
 
 Wip
 
-## Instalatie gids
+## Instalatie gids voor MongoDB via docker
+
+Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snelste manier om op weg te gaan met MongoDB. In deze gids leg ik stap voor stap uit hoe jij dit kunt doen! Het is ijgenlijk heel simpel het enigste wat je moet doen is deze comand in je cmd of powershell stoppen.
+
+![afbeelding](https://github.com/user-attachments/assets/215f63f5-e267-4401-b083-949ec45d3846)
+
+
+## Instalatie gids voor MongoDb atlas (cloud versie)
 
 Voor dat we kunnen beginen werken met MongoDB moeten we natuurlijk eerst installeren. ik ga stap voor stap uitleggen hoe je dat moet doen!
 surf eerst naar de MongoDB site (of klik [hier](https://www.mongodb.com/products/platform/atlas-database)). als je dat hebt gedaan ga je op de 'get started knop moeten klikken.
