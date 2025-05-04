@@ -159,4 +159,29 @@ Een Dockerfile is waar alles mee begint in Docker. Een Dockerfile is eigenlijk g
 
 ## Dockerfile maken
 
-wip
+Vooraleer we kunnen beginnen met een dockerfile maken zorg dat je eerst [Node.js](https://nodejs.org/en) hebt geeinstaleerd zonder dit gaat de file niet kunnen werken.
+Dit is een docker file 
+![afbeelding](https://github.com/user-attachments/assets/03582995-252e-4d19-a66e-0eebd9318f8b)
+Dit is hoe je volledig bestand er ongeveer uit moet zien.
+
+### Hoe maak je een docker file??
+
+Een docker file maken doe je gewoon door in je project een nieuw bestand te maken genaam Dockerfile opgepast want de spellening moet correct zijn en is hoofdletter gevoelig.
+
+![afbeelding](https://github.com/user-attachments/assets/3f3236d2-1de5-451e-baa0-8e5d8a1985cc) (zo ziet het er uit)
+
+### Wat doet alles in de Dockerfile?
+
+Ik ga regel per regel uitleggen hoe we een Dockerfile maken en wat de regels code juist doen.
+
+**Regel 1**
+
+![afbeelding](https://github.com/user-attachments/assets/dab23e72-cdc8-416b-b5e7-f96443b188ae)
+
+Dit is de versie van node dat we gaan gebruiken. Ik gebruik versie 18 omdat dit een lts (long time support) versie is je kan ook meer recentere versies van node gebruiken maar die zijn meestal nog niet lts.
+
+**Regel 2**
+
+![afbeelding](https://github.com/user-attachments/assets/d5b50ed8-69a1-4e17-9c54-1ee81a6bec25)
+
+Hier geef je de naam in van jouw workdirectory AKA de naam dat je aan je folder hebt gegeven waar je app in staat. In mijn geval is dit school-stuff.
