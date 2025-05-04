@@ -16,8 +16,38 @@ Wip
 
 Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snelste manier om op weg te gaan met MongoDB. In deze gids leg ik stap voor stap uit hoe jij dit kunt doen! Het is ijgenlijk heel simpel het enigste wat je moet doen is deze comand in je cmd of powershell stoppen.
 
-![afbeelding](https://github.com/user-attachments/assets/215f63f5-e267-4401-b083-949ec45d3846)
+![afbeelding](https://github.com/user-attachments/assets/13b17fa6-9ccb-4549-b107-0d50bb22d60f)
 
+Nu rap even uitleggen wat het comand dat ik net heb getoont doet.
+
+*docker run
+
+docker run is het basis comando voor je container op te starten
+
+**--name jentedb**
+
+dit is de naam van de database
+
+*-d
+
+dit betekent dat je de container in de detached modus runt wat dit betekent is dat we verder kunnen met de cmd en dat de container in de achtergrond verder draait.
+
+**-p 27017:27017**
+
+dit is het poort waarop de server draait 27017 is de standaard poort van Mongo dus ik raad aan hier niets aan te veranderen.
+
+*-e MONGO_INITDB_ROOT_USERNAME=jente
+
+Dit is de beheerdersnaam van de van de database meestal is dit admin
+
+*-e MONGO_INITDB_ROOT_PASSWORD=paswoordvanjente
+
+dit is het wachtwoord van de database
+
+*mongo
+
+Dit is de naam van de image, De mongo image is het officielle MongoDB Docker-image die je gebruikt om de container te draaien.
+*
 
 ## Instalatie gids voor MongoDb atlas (cloud versie)
 
