@@ -160,9 +160,6 @@ Een Dockerfile is waar alles mee begint in Docker. Een Dockerfile is eigenlijk g
 ## Dockerfile maken
 
 Vooraleer we kunnen beginnen met een dockerfile maken zorg dat je eerst [Node.js](https://nodejs.org/en) hebt geeinstaleerd zonder dit gaat de file niet kunnen werken.
-Dit is een docker file 
-![afbeelding](https://github.com/user-attachments/assets/03582995-252e-4d19-a66e-0eebd9318f8b)
-Dit is hoe je volledig bestand er ongeveer uit moet zien.
 
 ### Hoe maak je een docker file??
 
@@ -215,3 +212,7 @@ Hier geef je de poort in dat je app gebruikt in mijn voorbeeld is dit 2025 maar 
 ![afbeelding](https://github.com/user-attachments/assets/b98261ec-9c5c-4d27-8c51-c82f46b3a083)
 
 Deze regel zorgt ervoor dat als je de container runt de applicatie ook meteen opstart door in je cmd (comandline) "start" in te geven wat een basis comand is in node.js dat ervoor zorgt dat je app gaat runnen.
+
+![afbeelding](https://github.com/user-attachments/assets/03582995-252e-4d19-a66e-0eebd9318f8b)
+
+Dit is hoe je Dockerfile er nu uit moet zien.
