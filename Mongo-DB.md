@@ -19,6 +19,7 @@ Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snels
 ![afbeelding](https://github.com/user-attachments/assets/13b17fa6-9ccb-4549-b107-0d50bb22d60f)
 
 Nu rap even uitleggen wat het comand dat ik net heb getoont doet.
+En vergeet ook niet Docker Desktop op te starten anders gaat het command niet lukken.
 
 * docker run
 
@@ -47,6 +48,17 @@ dit is het wachtwoord van de database
 * mongo
 
 Dit is de naam van de image, De mongo image is het officielle MongoDB Docker-image die je gebruikt om de container te draaien.
+
+Meshien heb je all gemerkt dat als je naar de localhost surft er niks gebeurt. Dit komt omdat we eerst nog de MongoDB shell moeten installeren dit kan je makkelijk doen door [hier](https://downloads.mongodb.com/compass/mongosh-2.5.0-x64.msi) te klikken. 
+Nu we dit hebben gedaan kunnen we deze command in onze command line uitvoeren 
+
+![afbeelding](https://github.com/user-attachments/assets/7dfa03c5-1b29-43ad-bbff-f473455ec52c)
+
+Als alles is geeinstalleerd zou je dit moeten zien.
+
+![afbeelding](https://github.com/user-attachments/assets/eb8bfa63-c4c7-4191-93eb-0de8efae2032)
+
+Dit nu ben je verbonden met MongoDB
 
 
 ## Instalatie gids voor MongoDb atlas (cloud versie)
