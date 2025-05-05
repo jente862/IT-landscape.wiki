@@ -176,5 +176,27 @@ zo ver de gids Hopelijk is alles gelukt!!
 
 
 
-## Beheer
+## Basis beheer acties
+
+???
+
+## Docker volumes
+
+Docker volumes zijn een manier om de data van je container op te slaan buiten de container zelf. Zodat de gegevens opgeslagen blijven waneer de container stopt. Als je dit niet gebruikt wordt de data verloren eens je je database of te well container stopt. Je kan ook niet nog een volume aan een container toevoegen dus doe dit voor je een maakt!! wat je wel kan doen is een volume maken en hierna een container aan verwijzen waneer je een maakt. Je kan ook rechtstreeks een volume maken waneer je de container aan het maken bent.
+
+### Hoe maak je een docker volume 
+
+Als je de volume op voorand will maken kan je dit comando gebruiken
+
+![afbeelding](https://github.com/user-attachments/assets/da3d4245-5f9e-460c-bbc8-d66b9733f6d1) (vervang de jentevolume met de naam dat jij je volume wilt geven)
+
+**Waarom zouw je ooit op voorand een volume maken?**
+
+Meestal doe je dit als je data hebt die je aan meerdere container wilt geven. Of als je al je data hebt en deze op voorand in je volume wilt steken.
+
+WIP
+
+
+
+
 
