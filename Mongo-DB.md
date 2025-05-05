@@ -60,6 +60,70 @@ Als alles is geeinstalleerd zou je dit moeten zien.
 
 Dit nu ben je verbonden met MongoDB
 
+## Docker comandos voor het beheren van je MongoDB container
+
+Als je met docker werkt is het belangerijk dat je toch well de basis comandos kent omdat je zo vlot kunt werken comandos zoals je database opstarten. hertstarten, backup maken en afsluiten zijn een aantal voorbeelden van comandos die ik ga uitleggen
+
+* database(container) opstarten
+
+als je met docker werkt kan je via de cli dit ingeven voor je database op te starten
+
+![afbeelding](https://github.com/user-attachments/assets/2324e6f8-d875-453e-ae8d-d4acbdc41d1c) 
+
+in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers. Je zou je container opnieuw in de lijst van actieve containers moeten zien staan.
+
+* database(container) afsluiten
+
+Een container aflsuiten is even simpel als een opstarten. Een container afsluiten doe je als volgt.
+
+![afbeelding](https://github.com/user-attachments/assets/4edc7ad0-aa93-4c76-8d22-be7945a24196)
+
+in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers. Jouw container zou hier niet in mogen staan.
+
+* database(container) herstarten
+
+Als je je database hebt geupdate kan het well is zijn dat he deze ook gaat willen herstarten voor je updates te zien. dit doe je met het volgend command.
+
+![afbeelding](https://github.com/user-attachments/assets/ae0b9deb-9a38-42ad-92bd-1733c7ce3813)
+
+in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers.
+
+*  toegang te krijgen tot de MongoDB shell in je container
+
+Je kan via de cli ook toegan krijgen en werken in je database zelf. je kan bijvoorbeeld queries uitvoeren. De mongoDB shell wordt ook wel mongosh genoemt.
+de command dat je uit moet voeren om hier in te graken is als volgt.
+
+![afbeelding](https://github.com/user-attachments/assets/621ca7b9-99b1-4145-8d0c-e204a5df77f0)
+
+Wat doet dit comand nu? 
+
+* `docker exec`
+
+Met docker exec kan je toegang krijgen tot  de container en een commando of programma uitvoeren in de containeromgeving, zonder dat je in de container zelf hoeft te gaan.
+
+* `-it`
+
+-it bestaat ijgenlijk uit 2 delen  het `-i` gedeelte dat er voor zorgt dat je een interactieve sessie opent de i staat voor interactrive.
+Het 2e deel het `t` gedeelte maakt een terminal binnenin je terminal dit is nodig om met je mongoDB shell te werken.
+
+* `jentedb`
+
+Dit is gewoon de naam van de container deze vervang je best met je eigen naam.
+
+* `mongosh`
+
+mongosh is ijgenlijk gewoon de mongoDB shell die je opent hiermee ga je dus je database mee kunnen beheren. Dit zorgt er ook voor dat je je queries kan uitvoeren en ook dingen in je database aanmaken.
+
+Als je het comando hebt gedaan zouw je normaal dit moeten zien
+ 
+![afbeelding](https://github.com/user-attachments/assets/49943774-9a5e-4afe-a6f0-0f9699f89ed3)
+
+Hier kan je informatie zien zoals de log ID, de port waarmee je conecteert, de versie van mongoDB waar je momenteel op zit, de versie van mongosh waar je momenteel op zit en helemaal onderaan in je cli zouw je dit moeten zien.
+
+![afbeelding](https://github.com/user-attachments/assets/a8ef145c-1abf-45df-90e5-210f5c405e09)
+
+`test` hier kan je all je comands uitvoeren zoals queries op je database.
+
 
 ## Instalatie gids voor MongoDb atlas (cloud versie)
 
