@@ -1,18 +1,23 @@
 # Docker
 
 ## Wat is docker?
+***
+
 
 Docker is een open-source softwareplatform voor het ontwikkelen, verzenden en draaien van applicaties in containers. Containers maken het gemakkelijker om applicaties consistent uit te voeren op verschillende systemen. Docker helpt ontwikkelaars om applicaties sneller te ontwikkelen en af te ronden, omdat containers snel kunnen worden gestart en gestopt. Docker gebruikt images om de benodigde software en afhankelijkheden te laden in containers. Nadat een container is gestopt, kan deze worden verwijderd, maar de image blijft beschikbaar voor hergebruik.
 
 ## Waarom wordt docker gebruikt?
+***
 
 Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicaties sneller te maken en af te ronden, en omdat het op verschillende systemen consistent draait. Maar er zijn natuurlijk ook andere redenen waarom Docker gebruikt wordt. Docker-containers kunnen overal draaien, van laptops tot servers. Elke applicatie draait in zijn eigen container, wat goed is omdat er zo geen conflicten kunnen ontstaan. Ook kun je snel van versie wisselen, wat handig is voor het testen of als er iets misgaat. Bovendien gaat het verplaatsen van de container makkelijk; zo kun je bijvoorbeeld iets testen op je laptop en het daarna weer naar de server verplaatsen. De images die Docker gebruikt, maken het ook snel om applicaties te starten en te verwijderen, zonder dat je de software opnieuw hoeft te installeren.
 
 ## Docker History
+***
 
 wip
 
 ## Docker instalatie gids windows
+***
 
 Als u docker wilt installeren gaat u eerst naar de website zelf willen gaan via deze link (https://www.docker.com/products/docker-desktop/)
 als u op de link klikt ziet u normaal gezien dit
@@ -56,6 +61,7 @@ als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
 
 
 ## Basiscommando’s 
+***
 
 Docker heeft nog all veel commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
 all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
@@ -150,14 +156,17 @@ Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websit
 * https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
 
 ## Docker compose
-
+***
 wip
 
 ## Wat is een dockerfile?
+***
 
 Een Dockerfile is waar alles mee begint in Docker. Een Dockerfile is eigenlijk gewoon een tekstbestand waarin staat wat er moet gebeuren om de image te maken. Het resultaat van het bouwen van een Dockerfile is een Docker-image, en op basis van die image kan een container worden gedraaid. Je kan er een beetje over denken als de blauwprint voor de image.
 
 ## Dockerfile maken
+***
+
 
 Vooraleer we kunnen beginnen met een dockerfile maken zorg dat je eerst [Node.js](https://nodejs.org/en) hebt geeinstaleerd zonder dit gaat de file niet kunnen werken.
 
