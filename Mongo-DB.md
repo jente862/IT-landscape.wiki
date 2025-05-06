@@ -1,12 +1,14 @@
 # MongoDB
 
 ## Wat is MongoDB?
+
 ***
 
 
 MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur ([BSON](https://nl.wikipedia.org/wiki/BSON)) hebben.
 
 ## Voordelen van een noSQL database
+
 ***
 
 
@@ -14,9 +16,15 @@ Het voordeel aan een noSQL database (zoals mongoDB) is dat het meer dan gewoon S
 
 ## Praktishe toepassingen van MongoDB
 
+***
+
+
 Wip
 
 ## Instalatie gids voor MongoDB via docker
+
+***
+
 
 Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snelste manier om op weg te gaan met MongoDB. In deze gids leg ik stap voor stap uit hoe jij dit kunt doen! Het is ijgenlijk heel simpel het enigste wat je moet doen is deze comand in je cmd of powershell stoppen.
 
@@ -65,6 +73,9 @@ Als alles is geeinstalleerd zou je dit moeten zien.
 Dit nu ben je verbonden met MongoDB
 
 ## Docker comandos voor het beheren van je MongoDB container
+
+***
+
 
 Als je met docker werkt is het belangerijk dat je toch well de basis comandos kent omdat je zo vlot kunt werken comandos zoals je database opstarten. hertstarten, backup maken en afsluiten zijn een aantal voorbeelden van comandos die ik ga uitleggen
 
@@ -131,6 +142,9 @@ Hier kan je informatie zien zoals de log ID, de port waarmee je conecteert, de v
 
 ## Instalatie gids voor MongoDb atlas (cloud versie)
 
+***
+
+
 Voor dat we kunnen beginen werken met MongoDB moeten we natuurlijk eerst installeren. ik ga stap voor stap uitleggen hoe je dat moet doen!
 surf eerst naar de MongoDB site (of klik [hier](https://www.mongodb.com/products/platform/atlas-database)). als je dat hebt gedaan ga je op de 'get started knop moeten klikken.
 
@@ -182,9 +196,15 @@ zo ver de gids Hopelijk is alles gelukt!!
 
 ## Basis beheer acties
 
+***
+
+
 ???
 
 ## Docker volumes
+
+***
+
 
 Docker volumes zijn een manier om de data van je container op te slaan buiten de container zelf. Zodat de gegevens opgeslagen blijven waneer de container stopt. Als je dit niet gebruikt wordt de data verloren eens je je database of te well container stopt. Je kan ook niet nog een volume aan een container toevoegen dus doe dit voor je een maakt!! wat je wel kan doen is een volume maken en hierna een container aan verwijzen waneer je een maakt. Je kan ook rechtstreeks een volume maken waneer je de container aan het maken bent.
 
