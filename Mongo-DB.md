@@ -184,6 +184,10 @@ zo ver de gids Hopelijk is alles gelukt!!
 
 Docker volumes zijn een manier om de data van je container op te slaan buiten de container zelf. Zodat de gegevens opgeslagen blijven waneer de container stopt. Als je dit niet gebruikt wordt de data verloren eens je je database of te well container stopt. Je kan ook niet nog een volume aan een container toevoegen dus doe dit voor je een maakt!! wat je wel kan doen is een volume maken en hierna een container aan verwijzen waneer je een maakt. Je kan ook rechtstreeks een volume maken waneer je de container aan het maken bent.
 
+### Hoe werkt dockervolumes in de context van MongoDB
+
+Waneer je een MongoDB database maakt will je natuurlijk dat je gegevens opgeslagen wordt buiten je container. Met docker volumes houw je je gegevens bij zelfs all verwijder je de container. Zolang je de volume hebt heb je je data.
+
 ### Hoe maak je een docker volume 
 
 Als je de volume op voorand will maken kan je dit comando gebruiken
