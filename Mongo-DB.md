@@ -193,6 +193,41 @@ Als je de volume op voorand will maken kan je dit comando gebruiken
 **Waarom zouw je ooit op voorand een volume maken?**
 
 Meestal doe je dit als je data hebt die je aan meerdere container wilt geven. Of als je al je data hebt en deze op voorand in je volume wilt steken.
+Als je een volume hebt met de data dat je er in hebt gestoken hebt of je hebt een lege volume kan je deze bij het aanmaken van je container toevoegen.
+Dit doe je met het volgend comando.
+WIP
+
+
+Als je een volume wilt maken bij het maken van je container kan je dit redelijk makelijk doen met dit comando.
+
+![afbeelding](https://github.com/user-attachments/assets/6cba1a6e-1e67-49f7-9c86-f076e441238b)
+
+Nu nog even uitleggen wat dit comando doet.
+
+* `Docker run`
+
+Dit comando zouw je ondertussen all moeten kennen het is het comando dat een container voor je aanmaakt.
+
+* `-d`
+
+dit betekent dat de container draait in de achtergrond zodat wij verder kunnen werken in de terminall.
+
+* `--name jentecontainer`
+
+dit is gewoon de naam van je container vervang jentecontainer met de naam die jij wilt gebruiken.
+
+* `--mount source=jentevolume`
+
+dit comando is optioneel wat het doet is het maakt een volume voor je aan met de naam jentevolume dit hoef je in principe niet te doen want docker maakt automatish een volume voor je aan als je een container maakt. Waarom heb ik dit dan well gedaan? Ik heb het gedaan omdat de naam dat docker aan je volume zouw geven heel moeilijk is om te lezen daarom heb ik voor een simpele naam gekozen.
+
+* `target=/data/db`
+
+Dit is het pad waar jouw data wordt opgeslagen van het volume dat je aan het maken bent.
+
+* `mongo`
+
+Ten slotto hebben we dit nog. mongo is de image die we nodig hebben om onze database te maken.
+
 
 WIP
 
