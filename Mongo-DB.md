@@ -199,6 +199,7 @@ Als je de volume op voorand will maken kan je dit comando gebruiken
 Meestal doe je dit als je data hebt die je aan meerdere container wilt geven. Of als je al je data hebt en deze op voorand in je volume wilt steken.
 Als je een volume hebt met de data dat je er in hebt gestoken hebt of je hebt een lege volume kan je deze bij het aanmaken van je container toevoegen.
 Dit doe je met het volgend comando.
+
 WIP
 
 
