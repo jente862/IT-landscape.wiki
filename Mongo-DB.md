@@ -224,8 +224,6 @@ Meestal doe je dit als je data hebt die je aan meerdere container wilt geven. Of
 Als je een volume hebt met de data dat je er in hebt gestoken hebt of je hebt een lege volume kan je deze bij het aanmaken van je container toevoegen.
 Dit doe je met het volgend comando.
 
-WIP
-
 
 Als je een volume wilt maken bij het maken van je container kan je dit redelijk makelijk doen met dit comando.
 
@@ -257,8 +255,7 @@ Dit is het pad waar jouw data wordt opgeslagen van het volume dat je aan het mak
 
 Ten slotto hebben we dit nog. mongo is de image die we nodig hebben om onze database te maken.
 
-
-WIP
+Voor meer uitgebrijde informatie over docker volumes klik dan [hier](https://docs.docker.com/engine/storage/volumes/).
 
 
 
