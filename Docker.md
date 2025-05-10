@@ -161,19 +161,37 @@ Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websit
 ### Wat is Docker compose?
 ***
 
+Docker Compose is een tool die wordt gebruikt voor het beheren en configureren van meerdere containers via één enkel bestand genaamd docker-compose.yml.
+Zonder Docker Compose zou je voor elke container een apart commando moeten uitvoeren. Bijvoorbeeld: als je een website hebt met een webserver en een database, heb je meerdere containers nodig. Dit maakt het minder overzichtelijk en moeilijker te beheren.
+Het doel van het docker-compose.yml-bestand is om al je containers op één centrale plek te configureren, zodat je ze eenvoudig samen kunt opstarten, beheren en stoppen.
 
-
-wip
-
-### Waarom wordt Docker compose gebruikt?
-***
-
-wip
 
 ### Hoe maak je een Docker compose bestand?
 ***
 
-wip
+Een Docker Compose-bestand maken is eigenlijk niet zo moeilijk. Het eerste dat je moet doen, is je project of app openen in je favoriete code-editor (ik gebruik VS Code). Vervolgens maak je gewoon een nieuw bestand aan in je projectmap, genaamd docker-compose.yml (je kunt ook .yaml gebruiken als je dat liever hebt). Dit bestand zou er ongeveer zo uit moeten zien:
+
+![afbeelding](https://github.com/user-attachments/assets/2b2accb1-5e17-4e8d-b73b-dac0fcc1e08d)
+
+
+### Docker compose inhoud
+
+Nu we weten hoe je een docker compose bestand moet maken is het natuurlijk ook belganerijk dat je weet wat er in moet en hoe het werkt.
+Ik leg stap voor stap uit hoe het werkt en wat je moet doen.
+
+
+### Wat is YAML?
+***
+
+We gebruiken in on docker compose bestand .yml of .yaml dus het is goed om te weten wat yaml is als je bestand eventueel wilt uitbrijden of als je met YAML gaat willen werken in de toekomst.
+.yml of .yaml staat voor "YAML Ain’t Markup Language." Dit betekent dat YAML bedoeld is voor data en niet voor documenten. YAML is ontworpen om mensvriendelijk en gemakkelijk leesbaar te zijn. YAML maakt gebruik van inspringing (indentatie) om de structuur van de gegevens aan te geven dit maakt het meer begrijpbaar als je er naar kijkt. 
+YAML wordt voornamelijk gebruikt omdat het beter leesbaar is dan bijvoorbeeld JSON, door de eenvoudigere syntax en het gebruik van inspringing in plaats van haakjes en komma’s zoals in JSON. Ook werkt YAML met datatypes zoals onderandere lists, ints, bools, ... dit kan je ook niet doen in JSON omdat daar alles wordt gelezen als een string. Een voorbeel van hoe YAML er uitziet ziet er zo uit.
+
+![afbeelding](https://github.com/user-attachments/assets/1412f1b2-5daa-4972-98d4-c20bae597a49)
+
+Zoals je kan zien is YAML heel eenvoudig en werkt met meerde datatypes zoals bool en int ook kan je comentaar toevoegen wat je in JSON niet kan.
+Meer informatie over YAML kun je hier vinden: https://www.cert2connect.com/nl/publicaties/c2c-wiki/yaml
+
 
 
 ## Docker file
