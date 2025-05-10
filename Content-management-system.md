@@ -1,13 +1,11 @@
 # Drupal
 ## Wat is drupal?
-
 ***
 
 
 Drupal is een open-source contentmanagementsysteem (CMS) waarmee je dynamische websites kunt maken. Een CMS zoals Drupal maakt het bouwen van websites veel eenvoudiger, omdat je geen uitgebreide technische kennis nodig hebt om zelf een website te maken. Dit maakt Drupal aantrekkelijk voor zowel beginners als gevorderden. Drupal biedt ook verschillende sjablonen en thema's die je kunnen helpen om snel aan de slag te gaan. Omdat Drupal een grote en actieve community heeft, zijn er veel gratis modules, thema's en andere hulpmiddelen beschikbaar die je kunt gebruiken. Je hoeft niet per se gebruik te maken van deze gratis opties, maar ze kunnen je wel tijd en moeite besparen. Als je liever alles zelf bouwt en volledige controle hebt over je website, kun je dat ook doen.
 
 ## Waarom ik voor drupal gekozen heb
-
 ***
 
 
@@ -23,13 +21,18 @@ een aantal websites dat drupal gebruiken waar je waarshijnlijk van hebt gehoord.
 Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!! will je nog meer leuke websites die drupal gebruiken? dan kan je [hier](https://anyforsoft.com/blog/23-famous-drupal-websites/) terecht
 
 ## Opstart instructies
-
 ***
 
 wip
 
 ## Mijn cv pagina
-
 ***
 
-wip
+### Handige bronnen als je vast zit
+***
+
+### Stap voor stap instructies voor het maken van de cv pagina
+***
+
+### Eind resultaat en uitleg
+***
