@@ -157,16 +157,36 @@ Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websit
 
 ## Docker compose
 ***
+
+### Wat is Docker compose?
+***
+
+
+
 wip
 
-## Wat is een dockerfile?
+### Waarom wordt Docker compose gebruikt?
+***
+
+wip
+
+### Hoe maak je een Docker compose bestand?
+***
+
+wip
+
+
+## Docker file
+***
+
+
+### Wat is een dockerfile?
 ***
 
 Een Dockerfile is waar alles mee begint in Docker. Een Dockerfile is eigenlijk gewoon een tekstbestand waarin staat wat er moet gebeuren om de image te maken. Het resultaat van het bouwen van een Dockerfile is een Docker-image, en op basis van die image kan een container worden gedraaid. Je kan er een beetje over denken als de blauwprint voor de image.
 
-## Dockerfile maken
+### Dockerfile maken
 ***
-
 
 Vooraleer we kunnen beginnen met een dockerfile maken zorg dat je eerst [Node.js](https://nodejs.org/en) hebt geeinstaleerd zonder dit gaat de file niet kunnen werken.
 
