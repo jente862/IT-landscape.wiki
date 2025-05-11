@@ -9,7 +9,7 @@ MongoDB is een opensource document georienteerde noSql database. MongoDB slaat g
 ## Wat is noSQL
 ***
 
-NoSQL staat voor "not only sql" wat ijgenlijk wilt zeggen dat het meer is dan sql. de term vewijst ijgenlijk naar niet relationeele databses zoals mongoDB
+De term NoSQL verwijst naar niet-relationele databases, zoals MongoDB. Dit betekent dat de manier waarop data wordt opgeslagen verschilt van relationele databases. In een relationele database (SQL) sla je gegevens opgeslagen in tabellen, terwijl NoSQL vaak werkt met documenten of objecten. Hierdoor zijn joins meestal niet nodig. Je kunt nog steeds zoekopdrachten (queries) uitvoeren, maar de manier waarop dat gebeurt hang aff van de type NoSQL-database die je gebruikt. Omdat de data vaak in één document staat, is het sneller op te halen en eenvoudiger te lezen voor mensen die de database bekijken. Veel NoSQL-databases gebruiken JSON (of een vergelijkbaar formaat) om gegevens op te slaan.
 
 
 ## Voordelen van een noSQL database
@@ -19,9 +19,9 @@ het voordeel aan een NoSQL-database (zoals MongoDB) is vaak sneller dan een gewo
 In plaats van tabellen met vaste schemas werkt NoSQL met documenten. Hierdoor zijn geen joins nodig en staat alle informatie vaak in één document. Dit maakt het werken met data sneller en makkelijker.
 NoSQL-databases zijn daarom erg geschikt voor apps die veel data verwerken, zoals games of sociale netwerken.
 
+
 ## Praktishe toepassingen van MongoDB
 ***
-
 
 Wip
 
