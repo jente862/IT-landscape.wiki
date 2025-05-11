@@ -216,9 +216,16 @@ Je kent npm start waarschijnlijk wel als je met Node.js werkt. Wat deze lijn cod
 
 * `volumes:`
 
-Dit maakt voor ons een docker volume aan die we nodig hebben voor het opslaan van data binnen onze database. Onder de lijn code geef je het pad in waar het dit vollume moet gaan maken. Meer info over docker volumes kan je in het database deel vinden van de wiki of klik
+Dit maakt voor ons een docker volume aan die we nodig hebben voor het opslaan van data binnen onze database. Onder de lijn code geef je het pad in waar het dit vollume moet gaan mounten in de container. Meer info over docker volumes kan je in het database deel vinden van de wiki of klik [hier](https://github.com/jente862/IT-landscape/wiki/Mongo-DB#docker-volumes).
 
+* `MONGO_INITDB_DATABASE:`
 
+Deze lijn code maakt voor ons een mongoDB database aan. je geeft hier ook all direct een naam mee hoe je deze database wilt noemen. Ik heb mijn database jentedb genoemt.
+
+* `volumes:
+  mongo-data:`
+
+Deze lijn code zorgt ervoor dat de volume dat we eerder in de code hebben gemaakt dat deze gemount wordt aan de MongoDB container. Zonder dit worden er geen gegevens opgeslagen als we onze docker container voor mongoDB herstarten of verwijderen.
 
 
 ### Wat is YAML?
