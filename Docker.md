@@ -235,7 +235,17 @@ Deze lijn code maakt voor ons een mongoDB database aan. je geeft hier ook all di
 
 Deze lijn code zorgt ervoor dat de volume dat we eerder in de code hebben gemaakt dat deze gemount wordt aan de MongoDB container. Zonder dit worden er geen gegevens opgeslagen als we onze docker container voor mongoDB herstarten of verwijderen.
 
-WIP MOWT NOG COMMANDS TOEVOEGEN.
+Nu je alles hebt van je file will je deze natuurlijk ook starten dit kan je doen door het volgend comand in je cli in te geven.
+
+* `docker-compose up -d`
+
+Wat dit doet is de container of containers als je meerdere hebt starten. Zorg er well voor dat je in de just directory zit anders gebeurt er niets. De -d staat betekent dat de container in de achtergrond draait dit comand is optioneel en moet je dus niet gebruiken.
+
+![afbeelding](https://github.com/user-attachments/assets/13cbf294-09f7-4360-975a-903fa1bbee12)
+ 
+Voorbeeld van hoe het er uit ziet. Let well op dat je in de juiste directory zit!!
+
+
 
 ### Wat is YAML?
 ***
