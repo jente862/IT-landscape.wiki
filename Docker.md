@@ -230,6 +230,7 @@ Deze lijn code maakt voor ons een mongoDB database aan. je geeft hier ook all di
 
 Deze lijn code zorgt ervoor dat de volume dat we eerder in de code hebben gemaakt dat deze gemount wordt aan de MongoDB container. Zonder dit worden er geen gegevens opgeslagen als we onze docker container voor mongoDB herstarten of verwijderen.
 
+WIP MOWT NOG COMMANDS TOEVOEGEN.
 
 ### Wat is YAML?
 ***
