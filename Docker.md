@@ -17,7 +17,12 @@ Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicatie
 Van een kleine startup naar een wereldwijd succes
 Docker werd in 2013 ontwikkeld door het Amerikaanse bedrijf dotCloud, onder leiding van Solomon Hykes. Het begon als een intern project maar groeide al heel snel uit tot een indrukwekende technologie in softwareontwikkeling. Eerst maakte Docker gebruik van Linux Containers ([LXC](https://en.wikipedia.org/wiki/LXC)) als basis Maar vervangde deze later met hun eigen eigen container-engine genaamd libcontainer (nu bekend als [runc](https://en.wikipedia.org/wiki/Runc)) voor meer controle en flexibiliteit.
 
-WIP
+
+### Huidige toepassingen van Docker
+***
+
+Docker wordt gebruikt omdat het gemakkelijker is om software snel te ontwikkelen, testen en uit te voeren, zonder dat het uitmaakt waar je het draait. Het speelt een belangrijke rol in het sneller leveren van software en wordt vaak gebruikt voor microservices. Docker wordt ook nog vooral gebruikt omdat je makkelijk versies van andere projecten kan overnemen zonder dat je al de dependencies moet installeren, want die staan allemaal in je container. In 2025 telt Docker wereldwijd meer dan 7,3 miljoen gebruikers, en dat aantal blijft groeien. Deze populariteit is te danken aan de voortdurende innovatie binnen Docker en het feit dat het relatief weinig concurrentie heeft op het gebied van gebruiksvriendelijkheid en adoptie.
+
 
 ## Docker instalatie gids windows
 ***
