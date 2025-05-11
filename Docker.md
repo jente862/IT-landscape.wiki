@@ -178,6 +178,15 @@ Een Docker Compose-bestand maken is eigenlijk niet zo moeilijk. Het eerste dat j
 
 Nu we weten hoe je een docker compose bestand moet maken is het natuurlijk ook belganerijk dat je weet wat er in moet en hoe het werkt.
 Ik leg stap voor stap uit hoe het werkt en wat je moet doen.
+Dit is een voorbeeld van een docker compose bestand. 
+
+![afbeelding](https://github.com/user-attachments/assets/df1da32d-d1d9-40c4-835a-b8d8faa2d6ba)
+
+In het voorbeeld dat ik laat zien hoe je een compose bestand maakt dat voor ons 2 containers maakt 1 voor onze mongoDB database en 1 voor de app die ik maak. Ook maakt het een database genaamt jentedb en zorgt her ervoor dat deze ook gegevens kan bijhouden omdat we docker volumes gebruiken.
+
+Nu ga ik stap voor stap uitleggen wat elke regel doet en waarom ik het gebruikt heb.
+
+* 
 
 
 ### Wat is YAML?
