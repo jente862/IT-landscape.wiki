@@ -14,7 +14,10 @@ Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicatie
 ## Docker History
 ***
 
-wip
+Van een kleine startup naar een wereldwijd succes
+Docker werd in 2013 ontwikkeld door het Amerikaanse bedrijf dotCloud, onder leiding van Solomon Hykes. Het begon als een intern project maar groeide al heel snel uit tot een indrukwekende technologie in softwareontwikkeling. Eerst maakte Docker gebruik van Linux Containers ([LXC](https://en.wikipedia.org/wiki/LXC)) als basis Maar vervangde deze later met hun eigen eigen container-engine genaamd libcontainer (nu bekend als [runc](https://en.wikipedia.org/wiki/Runc)) voor meer controle en flexibiliteit.
+
+WIP
 
 ## Docker instalatie gids windows
 ***
