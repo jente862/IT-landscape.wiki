@@ -1,21 +1,25 @@
 # MongoDB
 
 ## Wat is MongoDB?
-
 ***
 
 MongoDB is gemaakt door een amerikaans bedrijf genaamd 10gen (hernoemd naar mongoDB inc in 2013) maar wat is mongoDB nu ijgenlijk?
 MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur ([BSON](https://nl.wikipedia.org/wiki/BSON)) hebben. 
 
-## Voordelen van een noSQL database
-
+## Wat is noSQL
 ***
 
+NoSQL staat voor "not only sql" wat ijgenlijk wilt zeggen dat het meer is dan sql. de term vewijst ijgenlijk naar niet relationeele databses zoals mongoDB
 
-Het voordeel aan een noSQL database (zoals mongoDB) is dat het meer dan gewoon SQL is. sommige noSQl databases zijn sneller dan een normale SQL database. maar ook meer shaalbaar en flexibel wat voor betere prestaties zorgt. Ook is een noSQl simpeler er zijn bijvoorbeeld geen joins dit doen ze door gegevens in 1 document op te slaan.
+
+## Voordelen van een noSQL database
+***
+
+het voordeel aan een NoSQL-database (zoals MongoDB) is vaak sneller dan een gewone relationele database (SQL). NoSQL is ook beter schaalbaar en flexibeler wat helpt bij goede prestaties als je project groeit of veel data gebruikt.
+In plaats van tabellen met vaste schemas werkt NoSQL met documenten. Hierdoor zijn geen joins nodig en staat alle informatie vaak in één document. Dit maakt het werken met data sneller en makkelijker.
+NoSQL-databases zijn daarom erg geschikt voor apps die veel data verwerken, zoals games of sociale netwerken.
 
 ## Praktishe toepassingen van MongoDB
-
 ***
 
 
