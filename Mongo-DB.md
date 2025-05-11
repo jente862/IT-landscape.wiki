@@ -41,23 +41,23 @@ docker run is het basis comando voor je container op te starten
 
 dit is de naam van de database
 
-* -d
+* `-d`
 
 dit betekent dat je de container in de detached modus runt wat dit betekent is dat we verder kunnen met de cmd en dat de container in de achtergrond verder draait.
 
-* -p 27017:27017
+* `-p 27017:27017`
 
 dit is het poort waarop de server draait 27017 is de standaard poort van Mongo dus ik raad aan hier niets aan te veranderen.
 
-* -e MONGO_INITDB_ROOT_USERNAME=jente
+* `-e MONGO_INITDB_ROOT_USERNAME=jente`
 
 Dit is de beheerdersnaam van de van de database meestal is dit admin
 
-* -e MONGO_INITDB_ROOT_PASSWORD=paswoordvanjente
+* `-e MONGO_INITDB_ROOT_PASSWORD=paswoordvanjente`
 
 dit is het wachtwoord van de database
 
-* mongo
+* `mongo`
 
 Dit is de naam van de image, De mongo image is het officielle MongoDB Docker-image die je gebruikt om de container te draaien.
 
