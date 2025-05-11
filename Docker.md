@@ -186,7 +186,39 @@ In het voorbeeld dat ik laat zien hoe je een compose bestand maakt dat voor ons 
 
 Nu ga ik stap voor stap uitleggen wat elke regel doet en waarom ik het gebruikt heb.
 
-* 
+* `version: "3.8"`
+
+Dit is voor de versie van docker compose dat je wilt gebruiken. Ik gebruik 3.8 omdat dit de meest gebruikte versie is. De nieuwste versie dat je kan gebruiken is 3.9. Ook is deze lijn niet verplicht in je docker compose bestand als je geen versie geeft gaat docker de nieuwste versie van docker compose nemen.
+
+* `services:`
+
+In services geef je all jouw containers die je wilt maken en configureren in als je het buiten services zet gaat er ook geen container gemaakt kunnen worden en geen database kunnen worden opgezet.
+
+* `web:` en `mongodb`
+
+Dit zijn de 2 services die wij gaan maken binnen ons docker compose bestand. web is voor heel onze app in een container te steken zodat we deze kunnen draaien via docker. mongodb is voor de database die we gaan maken. Onder deze lijnen code komt alles wat je gaat configureren binnen in de services bijvoorbeeld in mongodb maken we gebruik van volumes wat we in web niet doen.
+
+* `build: .`
+
+Wat build doet is 
+
+* `container_name:`
+
+Deze lijn code spreekt voor zichzelf je geeft hier in welke naam jij wilt gebruiken voor jouw docker container. Mijn container noemt bijvoorbeeld jente-frontend.
+
+* `ports:`
+
+Wat ports doet is Docker vertellen welke poort je app gebruikt binnen de container en welke poort je op je systeem wil gebruiken. In mijn geval betekent "2025:2025" dat de app op poort 2025 draait zowel binnen de container als op mijn computer. In mongo is dit standaart "27017:27017".
+
+* `command: ["npm", "start"]`
+
+Je kent npm start waarschijnlijk wel als je met Node.js werkt. Wat deze lijn code doet, is het commando npm start uitvoeren binnen de container. De komma tussen npm en start zorgt ervoor dat er tussen de 2 een spatie staat. Het commando npm start start je server zodat je naar localhost kunt gaan en je app kunt bekijken.
+
+* `volumes:`
+
+Dit maakt voor ons een docker volume aan die we nodig hebben voor het opslaan van data binnen onze database. Onder de lijn code geef je het pad in waar het dit vollume moet gaan maken. Meer info over docker volumes kan je in het database deel vinden van de wiki of klik
+
+
 
 
 ### Wat is YAML?
