@@ -33,11 +33,11 @@ Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snels
 Nu rap even uitleggen wat het comand dat ik net heb getoont doet.
 En vergeet ook niet Docker Desktop op te starten anders gaat het command niet lukken.
 
-* docker run
+* `docker run`
 
 docker run is het basis comando voor je container op te starten
 
-* --name jentedb
+* `--name jentedb`
 
 dit is de naam van de database
 
