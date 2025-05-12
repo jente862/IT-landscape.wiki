@@ -4,7 +4,7 @@
 ***
 
 MongoDB is gemaakt door een amerikaans bedrijf genaamd 10gen (hernoemd naar mongoDB inc in 2013) maar wat is mongoDB nu ijgenlijk?
-MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur ([BSON](https://nl.wikipedia.org/wiki/BSON)) hebben. 
+MongoDB is een opensource document georienteerde noSql database. MongoDB slaat gegevens op in documenten die een JSON achtige structuur ([BSON](https://nl.wikipedia.org/wiki/BSON)) hebben. Tegen woordig staat mongoDB bekend voor zijn flexibilitijt shaalbaarhijd en high performance.
 
 ## Wat is noSQL
 ***
@@ -23,14 +23,13 @@ NoSQL-databases zijn daarom erg geschikt voor apps die veel data verwerken, zoal
 ## Praktishe toepassingen van MongoDB
 ***
 
-Wip
+MongoDB wordt vaak gebruikt voor het bouwen van grote en schaalbare applicaties in de IT-wereld. Denk bijvoorbeeld aan games of social media-platforms die enorme hoeveelheden data verwerken. Een voordeel van MongoDB is dat je JavaScript kunt gebruiken in functies en aggregatiefuncties, die je direct naar de database kunt sturen. Daarnaast maakt MongoDB het gemakkelijk om data over meerdere servers te verdelen dankzij ingebouwde ondersteuning voor sharding en replica sets. MongoDB ondersteunt ook meerdere programmeertalen, zoals Python, Java, Node.js en C#, wat het zeer gebruiksvriendelijk maakt voor ontwikkelteams. Veel bedrijven kiezen voor MongoDB vanwege de schaalbaarheid en flexibiliteit, wat op de lange termijn kosten kan besparen op het gebied van hardware-upgrades.
 
 ## Instalatie gids voor MongoDB via docker
-
 ***
 
 
-Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snelste manier om op weg te gaan met MongoDB. In deze gids leg ik stap voor stap uit hoe jij dit kunt doen! Het is ijgenlijk heel simpel het enigste wat je moet doen is deze comand in je cmd of powershell stoppen.
+Je kan MongoDB ook via een docker container runnen. dit is de simpelste en snelste manier om op weg te gaan met MongoDB. In deze gids leg ik stap voor stap uit hoe jij dit kunt doen! Het is ijgenlijk heel simpel het enigste wat je moet doen is deze comand in je cmd of powershell stoppen. 
 
 ![afbeelding](https://github.com/user-attachments/assets/13b17fa6-9ccb-4549-b107-0d50bb22d60f)
 
