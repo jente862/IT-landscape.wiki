@@ -123,6 +123,7 @@ Zoals je ziet heb ik de melding gekregen dat mijn artikel is opgeslagen en als i
 
 ![afbeelding](https://github.com/user-attachments/assets/5d58d29d-79d5-4706-a0f4-191306f17dfc)
 
+Als we nu terug naar inhoud gaan kunnen we zien dat we een overzicht krijgen met de items dat wij gemaakt hebben ook kan je zien wie het heeft gemaakt, wanneer en de mogelijkheid om te verwijderen. Als we later een pagina maken gaat dit hier ook bij komen staan.
 
 
 ### Eind resultaat en uitleg
