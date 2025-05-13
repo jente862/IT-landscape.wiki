@@ -98,7 +98,9 @@ Met de basis layout ben je natuurlijk niet veel. Gelukkig is dit allemaal aanpas
 
 Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit.
 
-* Inhoud 
+### Inhoud 
+***
+
 
 ![afbeelding](https://github.com/user-attachments/assets/0dbcbb3f-b420-46a6-942e-041fe0ad1ea3)
 
@@ -124,6 +126,9 @@ Zoals je ziet heb ik de melding gekregen dat mijn artikel is opgeslagen en als i
 ![afbeelding](https://github.com/user-attachments/assets/5d58d29d-79d5-4706-a0f4-191306f17dfc)
 
 Als we nu terug naar inhoud gaan kunnen we zien dat we een overzicht krijgen met de items dat wij gemaakt hebben ook kan je zien wie het heeft gemaakt, wanneer en de mogelijkheid om te verwijderen. Als we later een pagina maken gaat dit hier ook bij komen staan.
+
+### Structuur
+***
 
 
 ### Eind resultaat en uitleg
