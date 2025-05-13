@@ -23,11 +23,67 @@ Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!
 ## Mijn cv pagina
 ***
 
-### Opstart instructies
+### Opstart instructies compose
 ***
 
-wip
+Als je jouw website wilt maken of in mijn geval een cv pagina met drupal zijn er 2 manieren 1 via de cli en 1 via visual studio code met docker compose.
+Als je vscode gebruikt heb je de mogelijkhijd om custom themas en components te maken wat je in de cli niet kan doen. Ook vind ik het meer overzichtelijk om alles bij te houden in een simpel bestand. In deze gids werk ik met de vscode manier als je hier niet mee wilt werken en de cli gebruiken kijk dan hier op deze website [HIER MOET NOG DE CORRECTE LINK](https://hub.docker.com/_/drupal). Open all vast je vscode en als alles opgestart is maak je een compose bestand aan genaamd `compose.yml` of (yaml). Dit ziet er zo uit.
 
+![afbeelding](https://github.com/user-attachments/assets/aa3de087-e92b-40fd-a11f-bacd7e886902)
+
+als je het bestand hebt gemaakt gaat er natuurlijk ook inhoud moeten zijn. Ik ga stap voor stap uitleggen wat ik in mijn compose bestand heb en wat het doet. Zo ziet het volledige bestand er uit dat je nodig gaat hebben.
+
+![afbeelding](https://github.com/user-attachments/assets/f9f2d9ab-7737-4bf6-a271-af7ff2cc3b30)
+
+HIER MOET UITLEG WAT DE REGELS DOEN
+
+Vergeet zeker niet je Docker Desktop te openen anders kunner er ook geen containers gemaakt worden.
+Nu je weet wat we gedaan hebben en hoe het in elkaar zit kunnen we beginnen met onze applicatie op te starten. Het commando dat je moet ingeven om je app te starten is `docker-compose up` wat dit comando doet is alles wat in je compose file staat lezen en uitvoeren. Als je dit hebt gedaan en het is gelukt zouw je dit moeten zien.
+
+![afbeelding](https://github.com/user-attachments/assets/3d57dc04-9808-469c-a621-9e29f8b82a7e)
+
+Het kan even duren voor dat alles installed is. Nu als dat klaar is kan je naar "http://localhost:8080" surfen.
+als je wilt kijken of je containers well draaien en of alles gelukt is can je even Docker Desktop openen.
+
+### Drupal instellen
+***
+
+Hopelijk is de gids hierboven vlot verlopen en heb je alles werken gekregen. Als je surft naar "http://localhost:8080" zou je normaal dit moeten zien.
+
+* Stap 1
+
+![afbeelding](https://github.com/user-attachments/assets/90d08c80-1db8-4477-b0f3-5d3f854062e6)
+
+Je geeft hier je taalvoorkeur in en klikt dan op continue.
+
+* Stap 2
+
+![afbeelding](https://github.com/user-attachments/assets/0001978e-7bc8-4244-ad8e-82d55cef6254)
+
+Voor deze gids gebruik ik de standaard installatie deze is ook het beste voor beginners. Je kan zelf natuurlijk kiezen wat je pakt. Als je dat hebt gedaan klik je op "Opslaan en doorgaan".
+
+* Stap 3
+
+![afbeelding](https://github.com/user-attachments/assets/de121c1b-f3b7-485d-b163-ecca3041d2d3)
+
+Je geeft hier in welk database je gebruikt en ook de naam, gebruikers naam en wachtwoord dit staat in je compose file die we eerder aangemaakt hebben.
+
+![afbeelding](https://github.com/user-attachments/assets/63ff3c70-6db5-465d-9756-77a229b1fa9c)
+
+Je kan dit gerust in volgorde ingeven. Pak natuurlijk well wat jij hebt gepakt en niet het mijne.
+Als uigebrijde opties open klikt kan je zien dat je daar ook een host kan ingeven. Je geeft hier best gewoon de naam van je database container in. De rest kan je hetzelvde houden.
+
+* stap 4
+
+![afbeelding](https://github.com/user-attachments/assets/f78c6742-1a2b-4145-93d1-f135bb45c22b)
+
+je kan hier zelf ingeven wat je wilt zoals de naam, email van de website een sterk wachtwoord en ook je tijd zone. Voor naam heb ik gepakt "jente zijn cv" omdat de website dat ik ga maken gewoon mijn cv gaat zijn. Als je een leuke naam hebt bedacht voor je website kan je gewoon op opslaan en doorgaan klikken.
+
+**Dat was het**
+
+![afbeelding](https://github.com/user-attachments/assets/377b401f-836b-4d7a-9e7b-a1e78e1f51d0)
+
+Zo simpel is het om een website te krijgen met drupal als alles gelukt is zouw je rechts vanboven de naam van je website moeten kunnen zien en ook je gebruikersnaam.
 
 
 ### Handige bronnen als je vast zit
