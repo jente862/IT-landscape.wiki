@@ -20,13 +20,15 @@ een aantal websites dat drupal gebruiken waar je waarshijnlijk van hebt gehoord.
 
 Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!! will je nog meer leuke websites die drupal gebruiken? dan kan je [hier](https://anyforsoft.com/blog/23-famous-drupal-websites/) terecht
 
-## Opstart instructies
+## Mijn cv pagina
+***
+
+### Opstart instructies
 ***
 
 wip
 
-## Mijn cv pagina
-***
+
 
 ### Handige bronnen als je vast zit
 ***
