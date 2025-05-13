@@ -92,5 +92,38 @@ Zo simpel is het om een website te krijgen met drupal als alles gelukt is zouw j
 ### Stap voor stap instructies voor het maken van de cv pagina
 ***
 
+Met de basis layout ben je natuurlijk niet veel. Gelukkig is dit allemaal aanpasbaar naar wat je wilt in deze gids toon ik hoe ik stap voor stap mijn cv pagina heb gemaakt.
+
+![afbeelding](https://github.com/user-attachments/assets/14a63c60-e83e-4443-97aa-0951f2396de5)
+
+Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit.
+
+* Inhoud 
+
+![afbeelding](https://github.com/user-attachments/assets/0dbcbb3f-b420-46a6-942e-041fe0ad1ea3)
+
+Op de inhoud pagina kan je inhoud toevoegen aan je website zoals artikels, blokken, en zelfs hele paginas. We zullen eerst beginnen met een artikel toe te voegen aan onze site.
+
+![afbeelding](https://github.com/user-attachments/assets/cb0128b5-acab-4230-bdbb-dc472c135bfa)
+
+Ik will graag wat uitleg over de site als je het bezoekt. Ik heb het een gepaste tittel gegeven en aangeduid dat het een artikel moet zijn dus nu kan ik op de "Inhoud toevoegen" knop klikken.
+
+![afbeelding](https://github.com/user-attachments/assets/28068589-57a3-42ba-a10e-1afdd8d98ab7)
+
+Hier maak ik dan het artikel. Zoals je ziet is het niet super uitgebreid maar als voorbeeld denk ik dat het well ok is. Je hebt opties voor de tekstopmaak zoals beperkte html, eenvoudige html en volledige html ik raad aan om altijd volledige html te kiezen want dit geeft je de meeste opties voor jouw artikel te maken. Aan de rechterkant van je scherm kan je ook dit zien. Je kan ook afbeeldingen toevoegen als je dat wilt maar dit is niet nodig voor mijn artikel. 
+
+![afbeelding](https://github.com/user-attachments/assets/915f46d5-25b3-421a-9eb0-2e3453de1e44)
+
+Hier zijn nog een aantal opties voor configuratie. Ik will bijvoorbeeld geen reacties kunnen toevoegen op mijn artikel dus dit zet ik op verborgen.
+als je op voorbeeldweergave klikt en tevreden bent met wat je ziet kan je op opslaan klikken.
+
+![afbeelding](https://github.com/user-attachments/assets/a1173eb5-5808-44e9-853d-68775bd33c02)
+
+Zoals je ziet heb ik de melding gekregen dat mijn artikel is opgeslagen en als ik nu naar de home pagina ga zie je het artikel staan.
+
+![afbeelding](https://github.com/user-attachments/assets/5d58d29d-79d5-4706-a0f4-191306f17dfc)
+
+
+
 ### Eind resultaat en uitleg
 ***
