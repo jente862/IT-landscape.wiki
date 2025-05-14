@@ -268,7 +268,7 @@ Stap 1 is aff!!
 
 Ik will graag ook een foto zodat de cv er meer profesioneel uitzien Alweer maak ik deze in de sidebalk. De stappen zijn hetzelvde als er boven aleen dezekeer plaats ik gewoon een foto.
 
-![afbeelding](https://github.com/user-attachments/assets/73e31de7-bab3-4413-84ee-20e7eb3367ed)
+![afbeelding](https://github.com/user-attachments/assets/32726ce0-15bc-4b5b-8c57-3031c381a915)
 
 Dit is all veel beter.
 
