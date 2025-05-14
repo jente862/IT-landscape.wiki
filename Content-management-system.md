@@ -127,6 +127,9 @@ Zoals je ziet heb ik de melding gekregen dat mijn artikel is opgeslagen en als i
 
 Als we nu terug naar inhoud gaan kunnen we zien dat we een overzicht krijgen met de items dat wij gemaakt hebben ook kan je zien wie het heeft gemaakt, wanneer en de mogelijkheid om te verwijderen. Als we later een pagina maken gaat dit hier ook bij komen staan.
 
+![afbeelding](https://github.com/user-attachments/assets/4dfd92fb-d6db-4c85-8765-ec656e6c1a50)
+
+
 ### Structuur
 ***
 
