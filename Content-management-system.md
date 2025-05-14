@@ -94,30 +94,6 @@ Zo simpel is het om een website te krijgen met drupal als alles gelukt is zouw j
 
 Met de basis layout ben je natuurlijk niet veel. Gelukkig is dit allemaal aanpasbaar naar wat je wilt in deze gids toon ik hoe ik stap voor stap mijn cv pagina heb gemaakt.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ![afbeelding](https://github.com/user-attachments/assets/14a63c60-e83e-4443-97aa-0951f2396de5)
 
 Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit. Of toch de gene dat ik heb gebruikt
@@ -289,6 +265,15 @@ Ik heb de blok opgeslagen in de zijbalk.
 ![afbeelding](https://github.com/user-attachments/assets/783104b2-03c4-4b67-aac8-e08304b65ea7)
 
 Stap 1 is aff!!
+
+Ik will graag ook een foto zodat de cv er meer profesioneel uitzien Alweer maak ik deze in de sidebalk. De stappen zijn hetzelvde als er boven aleen dezekeer plaats ik gewoon een foto.
+
+![afbeelding](https://github.com/user-attachments/assets/73e31de7-bab3-4413-84ee-20e7eb3367ed)
+
+Dit is all veel beter.
+
+
+
 
 
 
