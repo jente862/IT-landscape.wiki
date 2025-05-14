@@ -94,9 +94,34 @@ Zo simpel is het om een website te krijgen met drupal als alles gelukt is zouw j
 
 Met de basis layout ben je natuurlijk niet veel. Gelukkig is dit allemaal aanpasbaar naar wat je wilt in deze gids toon ik hoe ik stap voor stap mijn cv pagina heb gemaakt.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![afbeelding](https://github.com/user-attachments/assets/14a63c60-e83e-4443-97aa-0951f2396de5)
 
-Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit.
+Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit. Of toch de gene dat ik heb gebruikt
+
 
 ### Inhoud 
 ***
@@ -210,6 +235,42 @@ Hier heb ik de basis kleur aangepast naar violet. Als je nu terug gaat naar je h
 ***
 
 In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je deze allemaal zien, uisthakellen of activeren.
+
+![afbeelding](https://github.com/user-attachments/assets/8121ea9e-c39f-4477-b8b2-62755074bc6f)
+
+Ik heb dit volume geinstaleerd voor de layout van mijn site beter aan te kunnen passen en ik raad zeker aan dit ook te doen dit volume heb ik ook gebruikt in het structuur deel van de cv pagina. Ik heb ook het Field layout module geinstaleerd.
+
+### Pagina maken
+
+Nu we een beetje van alles hebben gezien hoop ik dat je een beetje beter overzicht hebt over hoe dat drupal werkt maar nu is het tijd door alles dat we gezien hebben door elkaar te mengen door een pagina te maken en de inhoud aan te passen
+
+![afbeelding](https://github.com/user-attachments/assets/feae6243-8b1b-4e6e-aeab-c76eb138ddde)
+
+Ik zouw nu graag mijn links willen bijwerken door de link naar mijn cv pagina toe tevoegen.
+
+![afbeelding](https://github.com/user-attachments/assets/5db2120a-b278-4c43-9545-a49afb11583f)
+
+Je kan dit makkelijk doen door op de link toevoegen knop te klikken.
+
+![afbeelding](https://github.com/user-attachments/assets/39409454-6b35-4cf6-b38b-1037fba90547)
+
+Hier kan je het pad van je pagina geven en ook hoe je het wilt noemen. Als je te vreden bent met wat je hebt ingevuld kan je op opslaan klikken en kan je zien dat het er bij is gekomen bij de navigatie. Als je dan ap cv klikt zie je dat ik naar de cv pagina bent gebracht.
+
+![afbeelding](https://github.com/user-attachments/assets/9d60fd38-240b-4203-b6fb-ae7b12c683c0)
+
+Hoog tijd om eens wat inhoud toe te voegen aan de cv pagina!!
+
+![afbeelding](https://github.com/user-attachments/assets/97fe6fb3-7da0-467a-bf87-9a37d4495530)
+
+Als je naar inhoud ga kan je zien dat we all een artikel en een pagina hebben gemaakt. Als je dan op bewerken klikt op de pagina zie je dat we nog geen inhoud hebben.
+
+![afbeelding](https://github.com/user-attachments/assets/f5e8bdb7-2b21-439d-b67a-85e9996296d5)
+
+Ik heb rap wat inhoud toegevoegd over mijn cv en dan kan ik deze gaan opslaan nu.
+
+![afbeelding](https://github.com/user-attachments/assets/c3b441ee-d26e-495f-a6da-fecd24e33df9)
+
+Succesfol opgeslagen de pagina is gemaakt!! Nu alleen nog een beetje stylen...
 
 ### Eind resultaat en uitleg
 ***
