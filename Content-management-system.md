@@ -164,6 +164,17 @@ Als je dat hebt gedaan kan je zien dat als je terug naar de home pagina gaat de 
 
 ![afbeelding](https://github.com/user-attachments/assets/4006c2fa-143f-42d3-9313-6b29cea3e2d0)
 
+Je hebt mishien ook all gezien dat als je ergen over hovert je dit ziet.
+
+![afbeelding](https://github.com/user-attachments/assets/923f4460-6f15-4ad6-9f19-4500788bd800)
+
+je kan als je hierop klikt zo ook gewoon de blok aanpassen of verwijderen. Ik geen inlog functie nodig dus ik ga deze verwijderen.
+
+![afbeelding](https://github.com/user-attachments/assets/0f1942d8-c272-4448-b89f-165330840ef4)
+
+Ik heb zowel het zoek formulier als de inlog verwijdert.
+
+
 
 ### Eind resultaat en uitleg
 ***
