@@ -129,9 +129,40 @@ Als we nu terug naar inhoud gaan kunnen we zien dat we een overzicht krijgen met
 
 ![afbeelding](https://github.com/user-attachments/assets/4dfd92fb-d6db-4c85-8765-ec656e6c1a50)
 
-
 ### Structuur
 ***
+
+Ik will graag ook wat content verwijderen die automatish gemaakt was bij het maken van de drupal site bijvoorbeeld de footer en het inloggen/uitloggen rechts vanboven. Deze content zit meestal in blokken, blokken zijn niet zoals artikels en paginas die je in de inhoud hebt gezoen maar wat blokken zijn is een stukje content die je op elke plek van je site kan zetten, bijvoorbeeld als je footer en titel van de site zijn blokken.
+
+![afbeelding](https://github.com/user-attachments/assets/73b3a7ab-5bf6-46a3-ae89-f2ea2c340872)
+
+Als je op structuur klikt krijg je hier ook allemaal dingen dat je kan doen met de blokken. Ik will eerst gewoon naar de blok indeling gaan wat hier kan ik de all bestaande blokken zien en deze aanpassen.
+
+![afbeelding](https://github.com/user-attachments/assets/6d6b6d62-98fc-47bb-b44b-75b2194eaee1)
+
+Hier kan je dus de indeling van je blokken zien je kan ook eenvoudig een blok plaatsen en de bestaande blokken instellen door het bijvoorbeeld uit te shakellen of te verwijderen. Als je op de knop zelf klikt. Ik heb de footer blok verwijdert en will graag zelf een maken. Ik kan makkelijk zelf een blok maken ik kan gewoon bij de footer op blok plaatsen klikken of ik kan terug naar de inhoud pagina gaan en daar zo een blok maken ik ga het gewoon doen bij de structuur pagina. 
+
+![afbeelding](https://github.com/user-attachments/assets/5135b9f8-2b83-4bcc-bef7-0830b525825c)
+
+Eens je op inhoudsblok toevoegen hebt geklikt.
+
+![afbeelding](https://github.com/user-attachments/assets/70249c51-ee7c-409f-b3bc-053a869a2b26)
+
+Ja ken hier gewoon op standaard blok klikken.
+
+![afbeelding](https://github.com/user-attachments/assets/d38e4559-70a5-4059-9431-d43be712b320)
+
+Ik heb rap een klijn voorbeeld gegeven van een footer ik heb hier mijn email en gsm nummer in gezet zodat als een bedrijd dit zou bezoeken niet perse naar de cv moet gaan om mijn contact gegevens te zien.
+
+![afbeelding](https://github.com/user-attachments/assets/6269ff5f-4fb7-44b4-887e-bbce040f9da5)
+
+Als je klaar bent en hebt opgeslagen kan je zien dat je de melding hebt gekregen dat je footer is gemaakt. Nu is er nog rap 1 ding dat ik wild doen en dat is aanvinken dat ik de titel niet will weergeven in de footer.
+
+![afbeelding](https://github.com/user-attachments/assets/ac0e440f-fdda-4500-91b9-1f65937a1f4d)
+
+Als je dat hebt gedaan kan je zien dat als je terug naar de home pagina gaat de footer is aangemaakt!!
+
+![afbeelding](https://github.com/user-attachments/assets/4006c2fa-143f-42d3-9313-6b29cea3e2d0)
 
 
 ### Eind resultaat en uitleg
