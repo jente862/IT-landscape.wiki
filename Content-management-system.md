@@ -185,7 +185,7 @@ je kan als je hierop klikt zo ook gewoon de blok aanpassen of verwijderen. Ik ge
 
 ![afbeelding](https://github.com/user-attachments/assets/0f1942d8-c272-4448-b89f-165330840ef4)
 
-Ik heb zowel het zoek formulier als de inlog verwijdert.
+Ik heb zowel het zoek formulier als de inlog verwijdert. Ook heb ik wat blokken verwijderd uit de cv pagina
 
 ### Uiterlijk
 ***
