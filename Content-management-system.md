@@ -136,7 +136,11 @@ Buiten de titel moet deze pagina niet veel inhoud hebben qua text. Dit is omdat 
 
 ![afbeelding](https://github.com/user-attachments/assets/dd726bd1-eaad-4291-8863-c87dfab5ef1e)
 
-Het is well belangerijk dat we een url alias mee geven anders kunnen we de pagina niet berijken
+Het is well belangerijk dat we een url alias mee geven anders kunnen we de pagina niet berijken.
+
+![afbeelding](https://github.com/user-attachments/assets/b3dae67d-5842-4221-a9ab-d49fc537da92)
+
+Ziezo de cv pagina is gemaakt nu aleen nog uitbrijden!!
 
 ### Structuur
 ***
