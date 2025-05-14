@@ -101,7 +101,6 @@ Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het
 ### Inhoud 
 ***
 
-
 ![afbeelding](https://github.com/user-attachments/assets/0dbcbb3f-b420-46a6-942e-041fe0ad1ea3)
 
 Op de inhoud pagina kan je inhoud toevoegen aan je website zoals artikels, blokken, en zelfs hele paginas. We zullen eerst beginnen met een artikel toe te voegen aan onze site.
@@ -128,6 +127,16 @@ Zoals je ziet heb ik de melding gekregen dat mijn artikel is opgeslagen en als i
 Als we nu terug naar inhoud gaan kunnen we zien dat we een overzicht krijgen met de items dat wij gemaakt hebben ook kan je zien wie het heeft gemaakt, wanneer en de mogelijkheid om te verwijderen. Als we later een pagina maken gaat dit hier ook bij komen staan.
 
 ![afbeelding](https://github.com/user-attachments/assets/4dfd92fb-d6db-4c85-8765-ec656e6c1a50)
+
+Natuurlijk heb ik ook een pagina nodig voor de cv zelf. Als je terug naar inhoud gaat maar deze keer een eenvoudige pagina klikt kan je dan zo een pagina maken.
+
+![afbeelding](https://github.com/user-attachments/assets/d4229a17-d784-4388-9e06-84864a8fc5b2)
+
+Buiten de titel moet deze pagina niet veel inhoud hebben qua text. Dit is omdat de we de paginna gaan vullen met blokken we gaan bijvoorbeeld een blok nodig hebben voor de foto en ook voor de footer en all die dingen.
+
+![afbeelding](https://github.com/user-attachments/assets/dd726bd1-eaad-4291-8863-c87dfab5ef1e)
+
+Het is well belangerijk dat we een url alias mee geven anders kunnen we de pagina niet berijken
 
 ### Structuur
 ***
@@ -192,13 +201,11 @@ Hier kan je all de instellingen zien dat je kan aanpassen zoals bijvoorbeeld een
 Hier heb ik de basis kleur aangepast naar violet. Als je nu terug gaat naar je home pagina ga je zien dat je header is aangepast met de nieuwe kleur.
 
 ![afbeelding](https://github.com/user-attachments/assets/c39fe4ca-861b-42f2-a08f-39eeb2cbbf02)
- 
-
 
 ### Uitbreiden
 ***
 
-In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je deze allemaal zien, uisthakellen of activeren
+In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je deze allemaal zien, uisthakellen of activeren.
 
 ### Eind resultaat en uitleg
 ***
