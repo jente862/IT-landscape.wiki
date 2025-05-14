@@ -174,7 +174,31 @@ je kan als je hierop klikt zo ook gewoon de blok aanpassen of verwijderen. Ik ge
 
 Ik heb zowel het zoek formulier als de inlog verwijdert.
 
+### Uiterlijk
+***
 
+In uiterlijk kan je all je geinstaleerde themas zien en deze ook aanpassen.
+
+![afbeelding](https://github.com/user-attachments/assets/8ddacefa-9bbd-4847-bdb8-d45d1ce71e34)
+
+Voorlopig heb ik nog alleen dit. Als ik nu mijn thema will aanpassen kan ik op de instellingen knop duwen.
+
+![afbeelding](https://github.com/user-attachments/assets/4cf1db7f-eebb-47b2-a923-aaf5d834df12)
+
+Hier kan je all de instellingen zien dat je kan aanpassen zoals bijvoorbeeld een logo maken kleur shema en ook pagina elementen tonen.
+
+![afbeelding](https://github.com/user-attachments/assets/7726404a-525e-42f4-b270-19e041688251)
+
+Hier heb ik de basis kleur aangepast naar violet. Als je nu terug gaat naar je home pagina ga je zien dat je header is aangepast met de nieuwe kleur.
+
+![afbeelding](https://github.com/user-attachments/assets/c39fe4ca-861b-42f2-a08f-39eeb2cbbf02)
+ 
+
+
+### Uitbreiden
+***
+
+In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je deze allemaal zien, uisthakellen of activeren
 
 ### Eind resultaat en uitleg
 ***
