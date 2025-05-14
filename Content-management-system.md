@@ -241,8 +241,9 @@ In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je
 Ik heb dit volume geinstaleerd voor de layout van mijn site beter aan te kunnen passen en ik raad zeker aan dit ook te doen dit volume heb ik ook gebruikt in het structuur deel van de cv pagina. Ik heb ook het Field layout module geinstaleerd.
 
 ### Pagina maken
+***
 
-Nu we een beetje van alles hebben gezien hoop ik dat je een beetje beter overzicht hebt over hoe dat drupal werkt maar nu is het tijd door alles dat we gezien hebben door elkaar te mengen door een pagina te maken en de inhoud aan te passen
+Nu we een beetje van alles hebben gezien hoop ik dat je een beetje beter overzicht hebt over hoe dat drupal werkt maar nu is het tijd door alles dat we gezien hebben door elkaar te mengen door de inhoud aan te passen van de pagina en dan ook te stylen achteraff
 
 ![afbeelding](https://github.com/user-attachments/assets/feae6243-8b1b-4e6e-aeab-c76eb138ddde)
 
@@ -270,7 +271,27 @@ Ik heb rap wat inhoud toegevoegd over mijn cv en dan kan ik deze gaan opslaan nu
 
 ![afbeelding](https://github.com/user-attachments/assets/c3b441ee-d26e-495f-a6da-fecd24e33df9)
 
-Succesfol opgeslagen de pagina is gemaakt!! Nu alleen nog een beetje stylen...
+Succesfol opgeslagen de pagina is gemaakt!! Aleen is het nu well een redelijk saaie pagina als dat ok is voor jouw all te beter maar als je net iets meer style wilt gaan we een beetje moeten refractoren. We gaan onze inhoud op splitsen in blokken. Als je naar structuur gaat en dan naar blokindeling kan je daar je blokken gaan maken door op blok plaatsen te duwen.
+
+![afbeelding](https://github.com/user-attachments/assets/a9964803-b18c-40ae-873c-a0fdeb05cef8)
+
+dan op standaartblok.
+
+![afbeelding](https://github.com/user-attachments/assets/61ad3110-b8c6-4199-a82a-bb7097fb76bb)
+
+Eens je een beshrijven hebt en blij bent met de inhoud van je blok kan je op "opslaan en instellen" klikken.
+Vergeet ook niet aan te geven op welke pagina je de blok wilt zien ik will het bijvoorbeeld aleen op de cv pagina.
+
+![afbeelding](https://github.com/user-attachments/assets/19862c82-2075-4d53-bb49-952504516980)
+
+Ik heb de blok opgeslagen in de zijbalk.
+
+![afbeelding](https://github.com/user-attachments/assets/783104b2-03c4-4b67-aac8-e08304b65ea7)
+
+Stap 1 is aff!!
+
+
+
 
 ### Eind resultaat en uitleg
 ***
