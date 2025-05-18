@@ -8,24 +8,39 @@ In plaats van voor elke stap in het ontwikkelproces aparte teams te hebben zoals
 
 ### CI
 
+Continuous Integration betekent dat ontwikkelaars vaak hun code samenvoegen met de rest van het project. Elke keer dat ze dit doen, wordt de code automatisch getest. Zo worden fouten snel gevonden. Het doel is om problemen vroeg op te kunnen vinden en het bouwen van de app of software sneller en beter te maken. Ontwikkelaars schrijven zelf tests voor hun code, zodat die automatisch gecontroleerd wordt. CI helpt ook bij het makkelijker en sneller uitbrengen van nieuwe versies van software. Daarnaast legt CI ook de basis voor het volgende deel CD.
 
 ### CI tools
 
 Een aantal bekende tools voor CI zijn,
 
 * Azure DevOps
+*GitLab
+
+WIP
 
 ### CD
 
+Continuous Deployment betekent dat nieuwe versies van een product automatisch worden gepublished zodra de code klaar is en alle tests zijn geslaagd. CD helpt om sneller nieuwe releases te leveren, zonder dat er een release team nodig is. Vroeger kon het weken of zelfs maanden duren voordat software live ging. Met CD kunnen bedrijven, zoals Spotify, meerdere keren per dag een release doen. Hierdoor kunnen fouten sneller worden opgelost en nieuwe functies sneller bij de gebruiker terechtkomen.
 
 ### CD tools
+
+Een aantal tools voor het CD zijn,
+
+* Jenkins
+* TeamCity
+
+WIP
 
 ## CI/CD pipeline?
 ***
 
+Voor als ik tijd heb
+
 ## Voordelen van CI/CD
 ***
 
+CI/CD 
 
 
 ## Documentatie deel 1
