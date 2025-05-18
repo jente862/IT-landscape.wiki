@@ -20,7 +20,8 @@ Een aantal bekende tools voor CI zijn,
 
 ### CD tools
 
-## CI/CD pipeline
+## CI/CD pipeline?
+***
 
 ## Voordelen van CI/CD
 ***
