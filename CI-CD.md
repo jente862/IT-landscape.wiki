@@ -21,7 +21,7 @@ WIP
 
 ### CD
 
-Continuous Deployment betekent dat nieuwe versies van een product automatisch worden gepublished zodra de code klaar is en alle tests zijn geslaagd. CD helpt om sneller nieuwe releases te leveren, zonder dat er een release team nodig is. Vroeger kon het weken of zelfs maanden duren voordat software live ging. Met CD kunnen bedrijven, zoals Spotify, meerdere keren per dag een release doen. Hierdoor kunnen fouten sneller worden opgelost en nieuwe functies sneller bij de gebruiker terechtkomen.
+Continuous Deployment betekent dat nieuwe versies van een product automatisch worden gepublished zodra de code klaar is en alle tests zijn geslaagd. CD helpt om sneller nieuwe releases te leveren, zonder dat er een release team nodig is. Vroeger kon het weken of zelfs maanden duren voordat software live ging. Met CD kunnen bedrijven, zoals Spotify, meerdere keren per dag een release doen. Hierdoor kunnen fouten sneller worden opgelost en nieuwe functies sneller bij de gebruiker terechtkomen, Soms gebeurt dit met de canary-methode. Hierbij wordt de nieuwe versie eerst maar aan een klein deel van de gebruikers getoond, bijvoorbeeld 10% of 20% Zo kan het bedrijf testen of alles goed werkt en feedback verzamelen, zonder dat meteen iedereen de update krijgt.
 
 ### CD tools
 
