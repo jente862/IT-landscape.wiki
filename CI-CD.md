@@ -15,7 +15,7 @@ Continuous Integration betekent dat ontwikkelaars vaak hun code samenvoegen met 
 Een aantal bekende tools voor CI zijn,
 
 * Azure DevOps
-*GitLab
+* GitLab
 
 WIP
 
