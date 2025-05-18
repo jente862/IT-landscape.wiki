@@ -40,7 +40,7 @@ Voor als ik tijd heb
 ## Voordelen van CI/CD
 ***
 
-CI/CD 
+CI/CD heeft veel voordelen en helpt teams om sneller en beter software te maken. Een groot voordeel is dat nieuwe versies van een app of programma sneller beschikbaar zijn. Je hoeft niet meer langs verschillende teams zoals het test en release team om een update live te zetten, want veel stappen zijn geautomatiseerd. Ook hoef je zelf minder handmatig te testen, omdat de code automatisch gecontroleerd wordt bij elke aanpassing. Zo worden fouten sneller gevonden en opgelost. CI/CD zorgt ook voor tevreden klanten, omdat zij minder lang hoeven te wachten op verbeteringen of nieuwe functies in hun product. Tot slot bespaart CI/CD kosten, omdat je minder mensen nodig hebt voor het testen, bouwen en publiceren van code. Voor grote bedrijven betekent dit dat ze minder geld uitgeven aan salarissen en processen efficiënter kunnen maken.
 
 
 ## Documentatie deel 1
