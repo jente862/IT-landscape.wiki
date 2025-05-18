@@ -9,7 +9,18 @@ In plaats van voor elke stap in het ontwikkelproces aparte teams te hebben zoals
 ### CI
 
 
+### CI tools
+
+Een aantal bekende tools voor CI zijn,
+
+* Azure DevOps
+
 ### CD
+
+
+### CD tools
+
+## CI/CD pipeline
 
 ## Voordelen van CI/CD
 ***
