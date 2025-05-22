@@ -63,6 +63,7 @@ Die kan je dan gebruiken voor jouw CI/CD pipeline.
 Als je dit ziet heeft het gewerkt!!
 
 ### Code koppelen aan jouw github repository
+***
 
 Je code in je repository zetten is niet zo moeilijk maar we hebben natuurlijk well eerst een nodig. Dit is gellukig ook niet zo moeilijk. We beginnen met de terminal te openen (liefst de terminal in vs code) 
 Dit geef je in in de terminal.
