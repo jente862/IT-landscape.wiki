@@ -173,6 +173,50 @@ Dit zijn de permissions die de workflow binnen GitHub heeft. We hebben `contents
 
 Dit is de start van all de jobs die uitgevoerd moeten worden ` build-and-push-image:` is de naam van de job die uitgevoerd gaat worden je kan deze naam veranderen naar wat je wilt Ik ga deze veranderen naar `build-and-push-image-jente` om aan te tonen dat het mijn code is. Nu nog `runs-on: ubuntu-latest` wat dit wilt zeggen is dat dat de job draait op de meest recente Ubuntu Linux runner die GitHub heeft dit moet niet ubuntu zijn maar het is well de meest gebruikte het kan ook `windows-latest` of `macos-latest` zijn. 
 
+* `steps:`
+
+Wat hieronder volgt zijn all de vershillende stappen die uitgevoerd moeten worden ik zall de stappen ook stap voor stap uitleggen.
+
+* `- name:` 
+
+Bij elke stap moet een naam voorzien worden deze kan je instellen zoals je zelf wilt.
+
+* `uses:`
+
+Met uses geef je aan welke GitHub Action er moet worden uitgevoerd. Die actie is meestal gemaakt door iemand anders en komt uit de GitHub Actions Marketplace. Een lijst met bestaande actions kan je [hier](https://github.com/marketplace?type=actions) vinden. Elke action bestaat uit 2 delen de naam en de verie bv: `actions/checkout@v4` actions/checkout is de naam van de action en de versie is @v4. De actions die ik gebruik zijn als volgt.
+
+* uses: actions/checkout@v4
+
+
+* uses: docker/login-action@v2
+
+
+* docker/metadata-action@v4
+
+
+* docker/build-push-action@v4
+
+
+* actions/attest-build-provenance@v2
+
+
+Nu we all dit hebben kunnen we is kijken of het werkt. Om te kijken of het werkt moet je gewoon een klijne aanpassing doen bijvoorbeeld wat comentaar of gewoon een update in je code doen en dan commiten en pushen in jouw main branch.
+
+![afbeelding](https://github.com/user-attachments/assets/44a46e6b-7a42-4f19-a457-da20a7ff8964)
+
+als ik hier op commit doen zouw alles normaal in effect moeten gaan vergeet ook niet op sync changes te duwen.
+Als we nu naar github gaan en naar onze repository naar de actions tab gaan kunnen we zien dat het bezig is met uit te voeren
+
+![afbeelding](https://github.com/user-attachments/assets/674f50c7-0cea-442f-8a4d-1762bd24676d)
+
+Geen zorgen als het wat lang duurt dat is normaal.
+
+![afbeelding](https://github.com/user-attachments/assets/3c5b9129-ac6b-454e-988e-215927a1fa7b)
+
+Zoals je kan zien hebben we een vinkje gekregen dat betekent dat alles is gelukt!!!
+
+
+
 
 voor een meer gedaileerde uitleg kan je ook [hier](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages) klikken.
 
