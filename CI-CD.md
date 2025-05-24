@@ -116,4 +116,39 @@ Een pipline opzetten is niet zo moeilijk maar er zijn well een paar dingen die w
 
 * In de app hebben we een Dockerfile nodig deze is niet moeilijk om te maken voor meer uitleg over een Dockerfile klik dan [hier](https://github.com/jente862/IT-landscape/wiki/Docker#docker-file).
 
+Nu we alles hebben om te beginnen kunnen we aan het nieuwe beginnen we willen namelijk hebben dat er een docker image wordt aangemaakt op onze github repository telkens we een aanpassing doen en deze pushen. Hoe we dit gaan doen is door gebruik te maken van github actions.
+
+We gaan 2 folders moeten maken een .github folder en daarin een workflows folder in de workflows folder zet je het volgende bestand.
+
+![afbeelding](https://github.com/user-attachments/assets/96c5f176-f94b-4fa9-ae96-3c7910ff2d80) `name: Pipeline opzetten
+
+Je kan de "CI-CD" vervangen met een naam die jij best vind maar aangezien dit het CI/CD gedeelte is van de wiki vond ik deze naam het best passen. In dat bestand kan je de volgende inhoud steken.
+
+![afbeelding](https://github.com/user-attachments/assets/ea2d2025-930f-4562-b1d6-e1abb34e5614) 
+
+Het is een beetje moeilijk om te lezen maar geen zorgen want ik ga deze code ook nog blok per blok uitleggen. Wat je moet weten is dat dit bestand altijd waneer je een pushed naar github via jouw Dockerfile een image gaat maken die op jouw github te zien gaat zijn. Nu tijd voor een lange uitleg van de code!!
+
+* `name: Pipeline opzetten`
+
+Deze regel bapaalt de naam van de workflow die ja gaat opzetten. Je kan deze zien als je naar hat actions tablad gaat in github. Voor mij ziet het er nu zo uit omdat ik all 2 keer gepushed heb.
+
+![afbeelding](https://github.com/user-attachments/assets/efb6ef9e-c0c9-409b-84ad-e07ce487d889)
+
+Je kan ook zien dat er #1 en #2 staat dit is gewoon de hoeveelde keer dat het gedaan is.
+
+* `on:
+  push:
+    branches: ['main']`
+
+Wat dit wilt betekenen is dat bij elke push op de main branch het bestand de resterende code gaat uitvoeren. Je kan hier ook andere opties geven zoals `pull_request:` Wat wilt zeggen dat bij elke pull request het bestand gaat uitvoeren en niet aleen een push request.
+
+* `env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}`
+
+Dit zijn de omgevings variabelen die in het bestand staan...
+
+
+voor een meer gedaileerde uitleg kan je ook [hier](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages) klikken.
+
 
