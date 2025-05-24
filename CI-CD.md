@@ -146,7 +146,32 @@ Wat dit wilt betekenen is dat bij elke push op de main branch het bestand de res
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}`
 
-Dit zijn de omgevings variabelen die in het bestand staan...
+Dit zijn de omgevings variabelen die in het bestand gaan instellen we hebben `REGISTRY: ghcr.io` en `IMAGE_NAME: ${{ github.repository }}` 
+
+* `REGISTRY: ghcr.io`
+
+ghrc, oftewel GitHub Container Registry, is een service binnen GitHub waarmee je Docker images kunt opslaan, beheren en delen rechtstreeks via GitHub zelf.
+
+* `IMAGE_NAME: ${{ github.repository }}`
+
+Dit is de naam van de image die we gaan maken of toch deel ervan. dit is well belangerijk want de naam gaat nu de naam zijn van jouw github repository bij mij is dit nu  it-landscape ja kan deze naam ook zelf instellen door in plaats van github.repository zelf een naam in te geven.
+
+Dit bepaalt (een deel van) de naam van de Docker image die we gaan maken. Standaard neemt deze de naam van je GitHub repository over In mijn geval is dat it-landscape. Je kunt dit ook zelf instellen door in plaats van ${{ github.repository }} een vaste naam te gebruiken, bijvoorbeeld jente-zijn-image.
+
+* `permissions:
+  contents: read
+  packages: write
+  attestations: write
+  id-token: write
+`
+
+Dit zijn de permissions die de workflow binnen GitHub heeft. We hebben `contents: read` nodig om de bestanden uit de repository te kunnen lezen, `packages: write` om Docker images te kunnen maken en uploaden, `attestations: write` om bewijzen van build-veiligheid (attestaties) te genereren, en tenslotte `id-token: write` voor authenticatie waar we geen wachtwoord voor nodig hebben.
+
+* `jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest`
+
+Dit is de start van all de jobs die uitgevoerd moeten worden ` build-and-push-image:` is de naam van de job die uitgevoerd gaat worden je kan deze naam veranderen naar wat je wilt Ik ga deze veranderen naar `build-and-push-image-jente` om aan te tonen dat het mijn code is. Nu nog `runs-on: ubuntu-latest` wat dit wilt zeggen is dat dat de job draait op de meest recente Ubuntu Linux runner die GitHub heeft dit moet niet ubuntu zijn maar het is well de meest gebruikte het kan ook `windows-latest` of `macos-latest` zijn. 
 
 
 voor een meer gedaileerde uitleg kan je ook [hier](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages) klikken.
