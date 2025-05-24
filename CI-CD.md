@@ -114,6 +114,6 @@ Een pipline opzetten is niet zo moeilijk maar er zijn well een paar dingen die w
 
 * De app van het puntje hierboven ik gebruik de docker get started app
 
-* In de app hebben we een Dockerfile nodig deze is niet moeilijk om te maken voor meer uitleg over een Dockerfile klik dan hier
+* In de app hebben we een Dockerfile nodig deze is niet moeilijk om te maken voor meer uitleg over een Dockerfile klik dan [hier](https://github.com/jente862/IT-landscape/wiki/Docker#docker-file).
 
 
