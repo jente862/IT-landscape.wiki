@@ -110,4 +110,10 @@ nu aleen nog de pipeline opzetten...
 
 ### CI/CD Pipeline opzetten
 
+Een pipline opzetten is niet zo moeilijk maar er zijn well een paar dingen die we nodig hebben om te beginnen.
+
+* De app van het puntje hierboven ik gebruik de docker get started app
+
+* In de app hebben we een Dockerfile nodig deze is niet moeilijk om te maken voor meer uitleg over een Dockerfile klik dan hier
+
 
