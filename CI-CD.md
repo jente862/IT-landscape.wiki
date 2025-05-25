@@ -185,13 +185,24 @@ Bij elke stap moet een naam voorzien worden deze kan je instellen zoals je zelf 
 
 Met uses geef je aan welke GitHub Action er moet worden uitgevoerd. Die actie is meestal gemaakt door iemand anders en komt uit de GitHub Actions Marketplace. Een lijst met bestaande actions kan je [hier](https://github.com/marketplace?type=actions) vinden. Elke action bestaat uit 2 delen de naam en de verie bv: `actions/checkout@v4` actions/checkout is de naam van de action en de versie is @v4. De actions die ik gebruik zijn als volgt.
 
-* uses: actions/checkout@v4
+* uses: actions/checkout@v4 / Deze regel zorgt ervoor dat je code wordt opgehaald van GitHub, zodat de workflow ermee kan werken in de rest van de code.
 
 
-* uses: docker/login-action@v2
+* uses: docker/login-action@v2 / Deze regel zorgt er voor dat je inlogt bij de container registry met de volgende lijnen code.
+
+* `registry: ${{ env.REGISTRY }}` / Dit geeft aan welke registry je gebruikt in ons geval is dit de GitHub Container Registry.
+
+* `username: ${{ github.actor }}` / Dit gebruikt automatisch de GitHub-gebruikersnaam van de persoon die het gaat uitvoeren. Dus als iemand de code gaat pushen gaat het zijn via zijn gebruikersnaam.
+
+* `password: ${{ secrets.GITHUB_TOKEN }}` / Dit gebruikt een token van GitHub om in te loggen, in plaats van een echt wachtwoord. Dit zorgt er voor dat we zelf niet moeten inloggen.
 
 
-* docker/metadata-action@v4
+* docker/metadata-action@v4 / Deze regel zorgt ervoor dat automatisch data wordt toegevoegd aan de Docker image zoals een tag of een versie nummer.
+
+* `images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}` / Dit gaat de naam van onze image zijn.
+
+
+* `docker/build-push-action@v4` /
 
 
 * docker/build-push-action@v4
