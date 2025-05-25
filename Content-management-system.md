@@ -35,7 +35,7 @@ als je het bestand hebt gemaakt gaat er natuurlijk ook inhoud moeten zijn. Ik ga
 
 ![afbeelding](https://github.com/user-attachments/assets/f9f2d9ab-7737-4bf6-a271-af7ff2cc3b30)
 
-HIER MOET UITLEG WAT DE REGELS DOEN
+Meer info over hoe een docker compose bestand in elkaar zit kan je naar het docker compose gedeelte van die wiki gaan dit gedeelte kan je [hier](https://github.com/jente862/IT-landscape/wiki/Docker#docker-compose) vinden.
 
 Vergeet zeker niet je Docker Desktop te openen anders kunner er ook geen containers gemaakt worden.
 Nu je weet wat we gedaan hebben en hoe het in elkaar zit kunnen we beginnen met onze applicatie op te starten. Het commando dat je moet ingeven om je app te starten is `docker-compose up` wat dit comando doet is alles wat in je compose file staat lezen en uitvoeren. Als je dit hebt gedaan en het is gelukt zouw je dit moeten zien.
