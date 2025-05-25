@@ -202,15 +202,26 @@ Met uses geef je aan welke GitHub Action er moet worden uitgevoerd. Die actie is
 * `images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}` / Dit gaat de naam van onze image zijn.
 
 
-* `docker/build-push-action@v4` /
+* `docker/build-push-action@v4` / Deze lijn code bouwt de Docker image en pushed het daarna naar de GitHub Container Registry.
+
+* `context: .` / dit gaat de huidige map pakken dit moet de locatie zijn waar je dockerfile in staat.
+
+* `push: true` / deze lijn wilt zeggen dat de Docker image na het bouwen automatisch naar de container registry gepusht moet worden.
+
+* `tags: ${{ steps.meta.outputs.tags }}` / deze lijn gebruikt de tags die eerder op zijn gehaald met de `docker/metadata-action` lijn en geeft deze tags aan de image die aangemaakt gaat worden.
+
+* `labels: ${{ steps.meta.outputs.labels }}` / Deze lijn gaat extra data aan de image toevoegen zoals de beshrijving of versie.
 
 
-* docker/build-push-action@v4
+* `actions/attest-build-provenance@v2` / Deze lijn code zorgt ervoor dat er een attestatie wordt aangemaakt voor de Docker image.
 
+* `subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}` / dit is de naam dat aan de image gegeven wordt.
 
-* actions/attest-build-provenance@v2
+* `subject-digest: ${{ steps.push.outputs.digest }}` / Dit geeft een unieke vingerafdruk aan de image.
 
+* `push-to-registry: true` / deze lijn zorgt er voor dat dit bestand ook meegestuurd wordt naar de Container registry.
 
+Ziezo dat is dan heel het bestand uitgelegd. Het lijk nogalveel maar opzich is het niet zo moeilijk meestal ga je wijnig tot geen aanpassingen moeten doen als je zelf zo een bestand gaat willen maken.
 Nu we all dit hebben kunnen we is kijken of het werkt. Om te kijken of het werkt moet je gewoon een klijne aanpassing doen bijvoorbeeld wat comentaar of gewoon een update in je code doen en dan commiten en pushen in jouw main branch.
 
 ![afbeelding](https://github.com/user-attachments/assets/44a46e6b-7a42-4f19-a457-da20a7ff8964)
@@ -225,9 +236,6 @@ Geen zorgen als het wat lang duurt dat is normaal.
 ![afbeelding](https://github.com/user-attachments/assets/3c5b9129-ac6b-454e-988e-215927a1fa7b)
 
 Zoals je kan zien hebben we een vinkje gekregen dat betekent dat alles is gelukt!!!
-
-
-
 
 voor een meer gedaileerde uitleg kan je ook [hier](https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages) klikken.
 
