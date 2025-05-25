@@ -144,7 +144,6 @@ Hier kan je informatie zien zoals de log ID, de port waarmee je conecteert, de v
 
 
 ## Instalatie gids voor MongoDb atlas (cloud versie)
-
 ***
 
 
