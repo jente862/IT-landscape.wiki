@@ -14,8 +14,8 @@ Zoals hierboven vermeld, wordt Docker gebruikt door developers om hun applicatie
 ## Docker History
 ***
 
-Van een kleine startup naar een wereldwijd succes
-Docker werd in 2013 ontwikkeld door het Amerikaanse bedrijf dotCloud, onder leiding van Solomon Hykes. Het begon als een intern project maar groeide al heel snel uit tot een indrukwekende technologie in softwareontwikkeling. Eerst maakte Docker gebruik van Linux Containers ([LXC](https://en.wikipedia.org/wiki/LXC)) als basis Maar vervangde deze later met hun eigen eigen container-engine genaamd libcontainer (nu bekend als [runc](https://en.wikipedia.org/wiki/Runc)) voor meer controle en flexibiliteit.
+Van een kleine start-up naar een wereldwijd succes
+Docker werd in 2013 ontwikkeld door het Amerikaanse bedrijf dotCloud, onder leiding van Solomon Hykes. Het begon als een intern project maar groeide al heel snel uit tot een indrukwekkende technologie in softwareontwikkeling. Eerst maakte Docker gebruik van Linux Containers ([LXC](https://en.wikipedia.org/wiki/LXC)) als basis Maar vervangende deze later met hun eigen eigen container-engine genaamd libcontainer (nu bekend als [runc](https://en.wikipedia.org/wiki/Runc)) voor meer controle en flexibiliteit.
 
 
 ### Huidige toepassingen van Docker
@@ -36,7 +36,7 @@ als u op de link klikt ziet u normaal gezien dit
 
 ![afbeelding](https://github.com/user-attachments/assets/20303f71-2e8d-438e-abc5-d7e7e4628017)
 
-* klik op het plan dat u wenst te kiezen (in deze gids gebreuken we de gratis versie van docker).
+* klik op het plan dat u wenst te kiezen (in deze gids gebruiken we de gratis versie van docker).
 * Log in of maak een account aan indien u nog geen account hebt.
 
 ![afbeelding](https://github.com/user-attachments/assets/b967a5f3-0fbb-4942-8c40-beb51eca4c22)
@@ -61,7 +61,7 @@ na dat je pc is herstart gaat docker normaal direct een aan gaan je hoeft niets 
 
 ![afbeelding](https://github.com/user-attachments/assets/c7314b57-c409-44e8-80a6-9bdc75f7d9b6)
 
-Log je opniew in
+Log je opnieuw in
 ![afbeelding](https://github.com/user-attachments/assets/fe368e5d-b14c-4dac-8347-7939218dbbef)
 
 als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
@@ -71,14 +71,14 @@ als je dit ziet heb je alles correct gedaan en is docker geinstaleerd
 ## Basiscommando’s 
 ***
 
-Docker heeft nog all veel commando's wat in het begin meshien well overwhelming kan zijn. hier zijn all wat basis comandos om je op weg te lijden.
-all deze comands worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
+Docker heeft nog all veel commando's wat in het begin mishien wel overwhelming kan zijn. hier zijn all wat basis commando's om je op weg te lijden.
+all deze commando's worden in een terminal uitgevoerd kijk naar de screenshots hieronder voor meer uitleg
 
 ### docker help 
 
 ![afbeelding](https://github.com/user-attachments/assets/bde78b10-5b3b-4df7-af9c-52944ef072ae)
 
-docker help is een zeer handige command die een groot deel de commands toont maar ook je docker versie en nog veel meer. Dit is handig voor te weten wat er in docker is.
+docker help is een zeer handige commando die een groot deel de commando's toont maar ook je docker versie en nog veel meer. Dit is handig voor te weten wat er in docker is.
 
 ### Een image maken
 
@@ -86,8 +86,8 @@ Voor een image te maken hebben we eerst een repository nodig.
 
 ![image](https://github.com/user-attachments/assets/f2fe00b7-9492-404b-92a7-73a8f67da434)
 
-gebruik het git clone https://github.com/docker/welcome-to-docker command om de repository aan te maken voor de tutorial
-switch naar de project directory waar deze repository zich bevind met deze cd welcome-to-docker command.
+gebruik het git clone https://github.com/docker/welcome-to-docker commando om de repository aan te maken voor de tutorial
+switch naar de project directory waar deze repository zich bevind met dit cd welcome-to-docker commando.
 
 ![image](https://github.com/user-attachments/assets/74ac3cdf-be95-4828-ad17-8754c03ecc10)
 
@@ -99,18 +99,18 @@ even kort uitleg over hoe deze command werkt.
 
 ![image](https://github.com/user-attachments/assets/f406319b-9eda-4e6b-92f9-573f010ede4b)
 
-het resultaat van het command eens uitgevoerd kan je nu als je naar de docker desktop app gaat zien dat er een image is gemaakt genaamd welkom-to-docker.
+het resultaat van dit commando eens uitgevoerd kan je nu als je naar de docker desktop app gaat zien dat er een image is gemaakt genaamd welkom-to-docker.
 
 ![image](https://github.com/user-attachments/assets/e75c3aa1-5bb9-4183-affc-9e9e4d431e08)
 
-resultaat van de command.
+resultaat van het commando.
 
 ### container maken op basis van een bestaande image
 
 ![image](https://github.com/user-attachments/assets/63277d88-925e-4ea9-b7ad-ef34336b2db6)
 
 docker run -it <ImageName> maakt een nieuwe Docker-container op basis van de opgegeven image en start deze container interactief.
-de it in deze command combineert 2 vlaggen
+de it in dit commando combineert 2 vlaggen
 * i Houdt de standaard input open, zodat je interactief met de container kunt werken.
 * t Maakt een soort terminal aan, zodat je een terminal krijgt om in de container te werken.
 
@@ -122,46 +122,46 @@ hier kan je de error negeren
 
 ![image](https://github.com/user-attachments/assets/beabcb6a-248a-49b3-a16a-36f92f2814e7)
 
-command zonder de -it 
+commando zonder de -it 
 
 ### Image verwijderen
 
-Als je een image maakt will je die natuurlijk niet voor altijd bij houden. Een image verwijderen is heel makelijk. Met deze command docker rmi <image_name>
-kan je image verwijderen met de naam dat je gegeven hebt. De rmi in de command staat voor remove image.
+Als je een image maakt wil je die natuurlijk niet voor altijd bij houden. Een image verwijderen is heel makelijk. Met deze command docker rmi <image_name>
+kan je image verwijderen met de naam dat je gegeven hebt. Het rmi in de commando staat voor remove image.
 
 ![image](https://github.com/user-attachments/assets/c3aec448-1986-42b5-a923-4dd532e64936)
 
-Resultaat van het uitgevoerde command. let well op dat je geen image kan verwijderen als er nog een container aan het draaien is.
+Resultaat van het uitgevoerde commando. let wel op dat je geen image kan verwijderen als er nog een container aan het draaien is.
 
 ### Container verwijderen
 
-Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een container verwijderen is heel makelijk. Met deze command docker rm <container_name> kan je een container verwijderen met de naam dat je gegeven hebt. de rm staat voor remove
+Als je een container maakt ga je die ook uiteindelijk willen verwijderen. een container verwijderen is heel makkelijk. Met dit commando docker rm <container_name> kan je een container verwijderen met de naam dat je gegeven hebt. de rm staat voor remove
 
 ![afbeelding](https://github.com/user-attachments/assets/35060d84-006f-4ff5-a526-7e1157b0e7da)
 
-Resultaat van het uitgevoerde command. let well op dat je geen container kan verwijderen als de container niet gestopt is.
+Resultaat van het uitgevoerde commando. let wel op dat je geen container kan verwijderen als de container niet gestopt is.
 
 ### Image searchen en pullen
 
-Een docker container heeft een image nodig en docker hub staat gelukkig vol met images met de command docker search <image_name> kan je makkelijk een image opzoeken via de terminal
+Een docker container heeft een image nodig en docker hub staat gelukkig vol met images met dit commando docker search <image_name> kan je makkelijk een image opzoeken via de terminal
 
 ![afbeelding](https://github.com/user-attachments/assets/2b8a6d02-0213-46c1-a188-edb58d76b9d7) 
 ![afbeelding](https://github.com/user-attachments/assets/ed85eaf9-c613-4702-9ed5-54b84c238a3e)
 
 
-In de screenshots hierboven kunnen we zien dat in screenshot 1 er geen image met de naam gevonden is maar in screenshot 2 well.
-Eenmaal je een image hebt gevonden dat je wilt gebruiken kan je deze ook pullen om ze zelf te kunnen gebruiken met het comando docker pull <image_name>
+In de screenshots hierboven kunnen we zien dat in screenshot 1 er geen image met de naam gevonden is maar in screenshot 2 wel.
+Eenmaal je een image hebt gevonden dat je wilt gebruiken kan je deze ook pullen om ze zelf te kunnen gebruiken met het commando docker pull <image_name>
 
 ![afbeelding](https://github.com/user-attachments/assets/f122941b-d83d-4847-be85-906cff011077)
 
-In de screenshot wordt getoond dat het image succesvol is gepulled en klaar is voor gebruik. Zodra de image gedownload is kan het gebruikt worden om container aan te maken
+In de screenshot wordt getoond dat het image succesvol is ge pulled en klaar is voor gebruik. Zodra de image gedownload is kan het gebruikt worden om container aan te maken
 
 ### Links
 
-Er zijn nog veel andere commands die je kan gebruiken. hier zijn een paar websites waar je meer gedetaileerde uitleg kan vinden over de docker commands
+Er zijn nog veel andere commando's die je kan gebruiken. hier zijn een paar websites waar je meer gedetailleerde uitleg kan vinden over de docker commando's
 
 * https://docs.docker.com/get-started/docker_cheatsheet.pdf Een cheatsheet voor de meest gebruikte commands.
-* https://docs.docker.com/reference/cli/docker/ vVoor een in depth uitleg over all de commands en de mogelijkheden ervan.
+* https://docs.docker.com/reference/cli/docker/ Voor een in depth uitleg over all de commando's en de mogelijkheden ervan.
 
 ## Docker compose
 ***
@@ -184,13 +184,13 @@ Een Docker Compose-bestand maken is eigenlijk niet zo moeilijk. Het eerste dat j
 
 ### Docker compose inhoud
 
-Nu we weten hoe je een docker compose bestand moet maken is het natuurlijk ook belganerijk dat je weet wat er in moet en hoe het werkt.
+Nu we weten hoe je een docker compose bestand moet maken is het natuurlijk ook belangrijk dat je weet wat er in moet en hoe het werkt.
 Ik leg stap voor stap uit hoe het werkt en wat je moet doen.
 Dit is een voorbeeld van een docker compose bestand. 
 
 ![afbeelding](https://github.com/user-attachments/assets/df1da32d-d1d9-40c4-835a-b8d8faa2d6ba)
 
-In het voorbeeld dat ik laat zien hoe je een compose bestand maakt dat voor ons 2 containers maakt 1 voor onze mongoDB database en 1 voor de app die ik maak. Ook maakt het een database genaamt jentedb en zorgt her ervoor dat deze ook gegevens kan bijhouden omdat we docker volumes gebruiken.
+In het voorbeeld dat ik laat zien hoe je een compose bestand maakt dat voor ons 2 containers maakt 1 voor onze mongoDB database en 1 voor de app die ik maak. Ook maakt het een database genaamd jentedb en zorgt her ervoor dat deze ook gegevens kan bijhouden omdat we docker volumes gebruiken.
 
 Nu ga ik stap voor stap uitleggen wat elke regel doet en waarom ik het gebruikt heb.
 
@@ -216,7 +216,7 @@ Deze lijn code spreekt voor zichzelf je geeft hier in welke naam jij wilt gebrui
 
 * `ports:`
 
-Wat ports doet is Docker vertellen welke poort je app gebruikt binnen de container en welke poort je op je systeem wil gebruiken. In mijn geval betekent "2025:2025" dat de app op poort 2025 draait zowel binnen de container als op mijn computer. In mongo is dit standaart "27017:27017".
+Wat ports doet is Docker vertellen welke poort je app gebruikt binnen de container en welke poort je op je systeem wil gebruiken. In mijn geval betekent "2025:2025" dat de app op poort 2025 draait zowel binnen de container als op mijn computer. In mongo is dit standaard "27017:27017".
 
 * `command: ["npm", "start"]`
 
@@ -224,7 +224,7 @@ Je kent npm start waarschijnlijk wel als je met Node.js werkt. Wat deze lijn cod
 
 * `volumes:`
 
-Dit maakt voor ons een docker volume aan die we nodig hebben voor het opslaan van data binnen onze database. Onder de lijn code geef je het pad in waar het dit vollume moet gaan mounten in de container. Meer info over docker volumes kan je in het database deel vinden van de wiki of klik [hier](https://github.com/jente862/IT-landscape/wiki/Mongo-DB#docker-volumes).
+Dit maakt voor ons een docker volume aan die we nodig hebben voor het opslaan van data binnen onze database. Onder de lijn code geef je het pad in waar het dit volume moet gaan mounten in de container. Meer info over docker volumes kan je in het database deel vinden van de wiki of klik [hier](https://github.com/jente862/IT-landscape/wiki/Mongo-DB#docker-volumes).
 
 * `MONGO_INITDB_DATABASE:`
 
@@ -243,7 +243,7 @@ Wat dit doet is de container of containers als je meerdere hebt starten. Zorg er
 
 ![afbeelding](https://github.com/user-attachments/assets/13cbf294-09f7-4360-975a-903fa1bbee12)
  
-Voorbeeld van hoe het er uit ziet. Let well op dat je in de juiste directory zit!!
+Voorbeeld van hoe het er uit ziet. Let wel op dat je in de juiste directory zit!!
 
 
 
@@ -252,11 +252,11 @@ Voorbeeld van hoe het er uit ziet. Let well op dat je in de juiste directory zit
 
 We gebruiken in on docker compose bestand .yml of .yaml dus het is goed om te weten wat yaml is als je bestand eventueel wilt uitbrijden of als je met YAML gaat willen werken in de toekomst.
 .yml of .yaml staat voor "YAML Ain’t Markup Language." Dit betekent dat YAML bedoeld is voor data en niet voor documenten. YAML is ontworpen om mensvriendelijk en gemakkelijk leesbaar te zijn. YAML maakt gebruik van inspringing (indentatie) om de structuur van de gegevens aan te geven dit maakt het meer begrijpbaar als je er naar kijkt. 
-YAML wordt voornamelijk gebruikt omdat het beter leesbaar is dan bijvoorbeeld JSON, door de eenvoudigere syntax en het gebruik van inspringing in plaats van haakjes en komma’s zoals in JSON. Ook werkt YAML met datatypes zoals onderandere lists, ints, bools, ... dit kan je ook niet doen in JSON omdat daar alles wordt gelezen als een string. Een voorbeel van hoe YAML er uitziet ziet er zo uit.
+YAML wordt voornamelijk gebruikt omdat het beter leesbaar is dan bijvoorbeeld JSON, door de eenvoudigere syntax en het gebruik van inspringing in plaats van haakjes en komma’s zoals in JSON. Ook werkt YAML met datatypes zoals onder andere lists, ints, bools, ... dit kan je ook niet doen in JSON omdat daar alles wordt gelezen als een string. Een voorbeel van hoe YAML er uitziet ziet er zo uit.
 
 ![afbeelding](https://github.com/user-attachments/assets/1412f1b2-5daa-4972-98d4-c20bae597a49)
 
-Zoals je kan zien is YAML heel eenvoudig en werkt met meerde datatypes zoals bool en int ook kan je comentaar toevoegen wat je in JSON niet kan.
+Zoals je kan zien is YAML heel eenvoudig en werkt met meerde datatypes zoals bool en int ook kan je commentaar toevoegen wat je in JSON niet kan.
 Meer informatie over YAML kun je hier vinden: https://www.cert2connect.com/nl/publicaties/c2c-wiki/yaml
 
 
@@ -277,7 +277,7 @@ Vooraleer we kunnen beginnen met een dockerfile maken zorg dat je eerst [Node.js
 
 ### Hoe maak je een docker file??
 
-Een docker file maken doe je gewoon door in je project een nieuw bestand te maken genaam Dockerfile opgepast want de spellening moet correct zijn en is hoofdletter gevoelig.
+Een docker file maken doe je gewoon door in je project een nieuw bestand te maken genaamd Dockerfile opgepast want de spellening moet correct zijn en is hoofdletter gevoelig.
 
 ![afbeelding](https://github.com/user-attachments/assets/3f3236d2-1de5-451e-baa0-8e5d8a1985cc) (zo ziet het er uit)
 
@@ -301,13 +301,13 @@ Hier geef je de naam in van jouw workdirectory AKA de naam dat je aan je folder 
 
 ![afbeelding](https://github.com/user-attachments/assets/e8149cf6-4d26-4180-9824-7daaec67b968)
 
-Hier geef je all de depenencys dat in je app zitten. Dit doen we omdat we als we een container runnen deze niet via de comand line in kunnen geven en omdat het ook ons tijd bespaart. 
+Hier geef je all de depenencies dat in je app zitten. Dit doen we omdat we als we een container runnen deze niet via de comand line in kunnen geven en omdat het ook ons tijd bespaart. 
 
 **Regel 4**
 
 ![afbeelding](https://github.com/user-attachments/assets/68a3fd4b-437b-485a-a5be-ee701a385c33)
 
-Deze regel zorgt ervoor dat Node.js word geeinstaleerd want zonder node.js gaatt de app ook niet kunnen runnen natuurlijk.
+Deze regel zorgt ervoor dat Node.js word geeinstaleerd want zonder node.js gaat de app ook niet kunnen runnen natuurlijk.
 
 **Regel 5**
 
@@ -325,7 +325,7 @@ Hier geef je de poort in dat je app gebruikt in mijn voorbeeld is dit 2025 maar 
 
 ![afbeelding](https://github.com/user-attachments/assets/b98261ec-9c5c-4d27-8c51-c82f46b3a083)
 
-Deze regel zorgt ervoor dat als je de container runt de applicatie ook meteen opstart door in je cmd (comandline) "start" in te geven wat een basis comand is in node.js dat ervoor zorgt dat je app gaat runnen.
+Deze regel zorgt ervoor dat als je de container runt de applicatie ook meteen opstart door in je cmd (comandline) "start" in te geven wat een basis commando is in node.js dat ervoor zorgt dat je app gaat runnen.
 
 ![afbeelding](https://github.com/user-attachments/assets/03582995-252e-4d19-a66e-0eebd9318f8b)
 
