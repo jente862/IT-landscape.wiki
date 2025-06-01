@@ -9,16 +9,16 @@ Drupal is een open-source contentmanagementsysteem (CMS) waarmee je dynamische w
 ***
 
 
-Ik heb voor drupal gekozen omdat het een van de grotere cms's is dat is goed omdat dat betekent dat er ook een groote community is waardoor als ik een probleem zou hebben makkelijker een oplossing kan vinden, maar ook omdat er veel add ons zijn die gemaakt zijn door die zelvde community.
+Ik heb voor drupal gekozen omdat het een van de grotere cms's is dat is goed omdat dat betekent dat er ook een grootte community is waardoor als ik een probleem zou hebben makkelijker een oplossing kan vinden, maar ook omdat er veel add ons zijn die gemaakt zijn door die zelfde community.
 Het is natuurlijk ook fijn dat drupal door een belg is gemaakt.
 
-een aantal websites dat drupal gebruiken waar je waarshijnlijk van hebt gehoord.
+een aantal websites dat drupal gebruiken waar je waarschijnlijk van hebt gehoord.
 *  [Nasa](https://www.nasa.gov/)
 * [Tesla](https://www.tesla.com/)
 * [Emmys](https://www.emmys.com/)
 * [Oxford](https://www.ox.ac.uk/)
 
-Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!! will je nog meer leuke websites die drupal gebruiken? dan kan je [hier](https://anyforsoft.com/blog/23-famous-drupal-websites/) terecht
+Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!! wil je nog meer leuke websites die drupal gebruiken? dan kan je [hier](https://anyforsoft.com/blog/23-famous-drupal-websites/) terecht
 
 ## Mijn cv pagina
 ***
@@ -27,7 +27,7 @@ Fun fact de website van [UCLL](https://www.ucll.be/nl) is ook gemaakt in drupal!
 ***
 
 Als je jouw website wilt maken of in mijn geval een cv pagina met drupal zijn er 2 manieren 1 via de cli en 1 via visual studio code met docker compose.
-Als je vscode gebruikt heb je de mogelijkhijd om custom themas en components te maken wat je in de cli niet kan doen. Ook vind ik het meer overzichtelijk om alles bij te houden in een simpel bestand. In deze gids werk ik met de vscode manier als je hier niet mee wilt werken en de cli gebruiken kijk dan hier op deze website [HIER MOET NOG DE CORRECTE LINK](https://hub.docker.com/_/drupal). Open all vast je vscode en als alles opgestart is maak je een compose bestand aan genaamd `compose.yml` of (yaml). Dit ziet er zo uit.
+Als je vscode gebruikt heb je de mogelijkheid om custom themas en components te maken wat je in de cli niet kan doen. Ook vind ik het meer overzichtelijk om alles bij te houden in een simpel bestand. In deze gids werk ik met de vscode manier als je hier niet mee wilt werken en de cli gebruiken kijk dan hier op deze website [HIER MOET NOG DE CORRECTE LINK](https://hub.docker.com/_/drupal). Open all vast je vscode en als alles opgestart is maak je een compose bestand aan genaamd `compose.yml` of (yaml). Dit ziet er zo uit.
 
 ![afbeelding](https://github.com/user-attachments/assets/aa3de087-e92b-40fd-a11f-bacd7e886902)
 
@@ -37,13 +37,13 @@ als je het bestand hebt gemaakt gaat er natuurlijk ook inhoud moeten zijn. Ik ga
 
 Meer info over hoe een docker compose bestand in elkaar zit kan je naar het docker compose gedeelte van die wiki gaan dit gedeelte kan je [hier](https://github.com/jente862/IT-landscape/wiki/Docker#docker-compose) vinden.
 
-Vergeet zeker niet je Docker Desktop te openen anders kunner er ook geen containers gemaakt worden.
-Nu je weet wat we gedaan hebben en hoe het in elkaar zit kunnen we beginnen met onze applicatie op te starten. Het commando dat je moet ingeven om je app te starten is `docker-compose up` wat dit comando doet is alles wat in je compose file staat lezen en uitvoeren. Als je dit hebt gedaan en het is gelukt zouw je dit moeten zien.
+Vergeet zeker niet je Docker Desktop te openen anders kunnen er ook geen containers gemaakt worden.
+Nu je weet wat we gedaan hebben en hoe het in elkaar zit kunnen we beginnen met onze applicatie op te starten. Het commando dat je moet ingeven om je app te starten is `docker-compose up` wat dit commando doet is alles wat in je compose file staat lezen en uitvoeren. Als je dit hebt gedaan en het is gelukt zou je dit moeten zien.
 
 ![afbeelding](https://github.com/user-attachments/assets/3d57dc04-9808-469c-a621-9e29f8b82a7e)
 
 Het kan even duren voor dat alles installed is. Nu als dat klaar is kan je naar "http://localhost:8080" surfen.
-als je wilt kijken of je containers well draaien en of alles gelukt is can je even Docker Desktop openen.
+als je wilt kijken of je containers wel draaien en of alles gelukt is kan je even Docker Desktop openen.
 
 ### Drupal instellen
 ***
@@ -70,8 +70,8 @@ Je geeft hier in welk database je gebruikt en ook de naam, gebruikers naam en wa
 
 ![afbeelding](https://github.com/user-attachments/assets/63ff3c70-6db5-465d-9756-77a229b1fa9c)
 
-Je kan dit gerust in volgorde ingeven. Pak natuurlijk well wat jij hebt gepakt en niet het mijne.
-Als uigebrijde opties open klikt kan je zien dat je daar ook een host kan ingeven. Je geeft hier best gewoon de naam van je database container in. De rest kan je hetzelvde houden.
+Je kan dit gerust in volgorde ingeven. Pak natuurlijk wel wat jij hebt gepakt en niet het mijne.
+Als uigebrijde opties open klikt kan je zien dat je daar ook een host kan ingeven. Je geeft hier best gewoon de naam van je database container in. De rest kan je hetzelfde houden.
 
 * stap 4
 
@@ -83,7 +83,7 @@ je kan hier zelf ingeven wat je wilt zoals de naam, email van de website een ste
 
 ![afbeelding](https://github.com/user-attachments/assets/377b401f-836b-4d7a-9e7b-a1e78e1f51d0)
 
-Zo simpel is het om een website te krijgen met drupal als alles gelukt is zouw je rechts vanboven de naam van je website moeten kunnen zien en ook je gebruikersnaam.
+Zo simpel is het om een website te krijgen met drupal als alles gelukt is zou je rechts vanboven de naam van je website moeten kunnen zien en ook je gebruikersnaam.
 
 
 ### Handige bronnen als je vast zit
@@ -96,7 +96,7 @@ Met de basis layout ben je natuurlijk niet veel. Gelukkig is dit allemaal aanpas
 
 ![afbeelding](https://github.com/user-attachments/assets/14a63c60-e83e-4443-97aa-0951f2396de5)
 
-Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit. Of toch de gene dat ik heb gebruikt
+Je hebt deze knoppen waarschijnlijk all gezien maar wat doen ze nu eigenlijk? het kan nog all veel lijken en mishien niet allemaal even duidelijk daarom leg ik het stap voor stap uit. Of toch de gene dat ik heb gebruikt
 
 
 ### Inhoud 
@@ -104,19 +104,19 @@ Je hebt deze knoppen waarshijnlijk all gezien maar wat doen ze nu eigenlijk? het
 
 ![afbeelding](https://github.com/user-attachments/assets/0dbcbb3f-b420-46a6-942e-041fe0ad1ea3)
 
-Op de inhoud pagina kan je inhoud toevoegen aan je website zoals artikels, blokken, en zelfs hele paginas. We zullen eerst beginnen met een artikel toe te voegen aan onze site.
+Op de inhoud pagina kan je inhoud toevoegen aan je website zoals artikels, blokken, en zelfs hele pagina's. We zullen eerst beginnen met een artikel toe te voegen aan onze site.
 
 ![afbeelding](https://github.com/user-attachments/assets/cb0128b5-acab-4230-bdbb-dc472c135bfa)
 
-Ik will graag wat uitleg over de site als je het bezoekt. Ik heb het een gepaste tittel gegeven en aangeduid dat het een artikel moet zijn dus nu kan ik op de "Inhoud toevoegen" knop klikken.
+Ik wil graag wat uitleg over de site als je het bezoekt. Ik heb het een gepaste tittel gegeven en aangeduid dat het een artikel moet zijn dus nu kan ik op de "Inhoud toevoegen" knop klikken.
 
 ![afbeelding](https://github.com/user-attachments/assets/28068589-57a3-42ba-a10e-1afdd8d98ab7)
 
-Hier maak ik dan het artikel. Zoals je ziet is het niet super uitgebreid maar als voorbeeld denk ik dat het well ok is. Je hebt opties voor de tekstopmaak zoals beperkte html, eenvoudige html en volledige html ik raad aan om altijd volledige html te kiezen want dit geeft je de meeste opties voor jouw artikel te maken. Aan de rechterkant van je scherm kan je ook dit zien. Je kan ook afbeeldingen toevoegen als je dat wilt maar dit is niet nodig voor mijn artikel. 
+Hier maak ik dan het artikel. Zoals je ziet is het niet super uitgebreid maar als voorbeeld denk ik dat het wel ok is. Je hebt opties voor de tekstopmaak zoals beperkte html, eenvoudige html en volledige html ik raad aan om altijd volledige html te kiezen want dit geeft je de meeste opties voor jouw artikel te maken. Aan de rechterkant van je scherm kan je ook dit zien. Je kan ook afbeeldingen toevoegen als je dat wilt maar dit is niet nodig voor mijn artikel. 
 
 ![afbeelding](https://github.com/user-attachments/assets/915f46d5-25b3-421a-9eb0-2e3453de1e44)
 
-Hier zijn nog een aantal opties voor configuratie. Ik will bijvoorbeeld geen reacties kunnen toevoegen op mijn artikel dus dit zet ik op verborgen.
+Hier zijn nog een aantal opties voor configuratie. Ik wil bijvoorbeeld geen reacties kunnen toevoegen op mijn artikel dus dit zet ik op verborgen.
 als je op voorbeeldweergave klikt en tevreden bent met wat je ziet kan je op opslaan klikken.
 
 ![afbeelding](https://github.com/user-attachments/assets/a1173eb5-5808-44e9-853d-68775bd33c02)
@@ -133,28 +133,28 @@ Natuurlijk heb ik ook een pagina nodig voor de cv zelf. Als je terug naar inhoud
 
 ![afbeelding](https://github.com/user-attachments/assets/d4229a17-d784-4388-9e06-84864a8fc5b2)
 
-Buiten de titel moet deze pagina niet veel inhoud hebben qua text. Dit is omdat de we de paginna gaan vullen met blokken we gaan bijvoorbeeld een blok nodig hebben voor de foto en ook voor de footer en all die dingen.
+Buiten de titel moet deze pagina niet veel inhoud hebben qua tekst. Dit is omdat de we de pagina gaan vullen met blokken we gaan bijvoorbeeld een blok nodig hebben voor de foto en ook voor de footer en all die dingen.
 
 ![afbeelding](https://github.com/user-attachments/assets/dd726bd1-eaad-4291-8863-c87dfab5ef1e)
 
-Het is well belangerijk dat we een url alias mee geven anders kunnen we de pagina niet berijken.
+Het is wel belangrijk dat we een url alias mee geven anders kunnen we de pagina niet bereiken.
 
 ![afbeelding](https://github.com/user-attachments/assets/b3dae67d-5842-4221-a9ab-d49fc537da92)
 
-Ziezo de cv pagina is gemaakt nu aleen nog uitbrijden!!
+Ziezo de cv pagina is gemaakt nu alleen nog uitbreiden!!
 
 ### Structuur
 ***
 
-Ik will graag ook wat content verwijderen die automatish gemaakt was bij het maken van de drupal site bijvoorbeeld de footer en het inloggen/uitloggen rechts vanboven. Deze content zit meestal in blokken, blokken zijn niet zoals artikels en paginas die je in de inhoud hebt gezoen maar wat blokken zijn is een stukje content die je op elke plek van je site kan zetten, bijvoorbeeld als je footer en titel van de site zijn blokken.
+Ik wil graag ook wat content verwijderen die automatisch gemaakt was bij het maken van de drupal site bijvoorbeeld de footer en het inloggen/uitloggen rechts vanboven. Deze content zit meestal in blokken, blokken zijn niet zoals artikels en pagina's die je in de inhoud hebt gezoen maar wat blokken zijn is een stukje content die je op elke plek van je site kan zetten, bijvoorbeeld als je footer en titel van de site zijn blokken.
 
 ![afbeelding](https://github.com/user-attachments/assets/73b3a7ab-5bf6-46a3-ae89-f2ea2c340872)
 
-Als je op structuur klikt krijg je hier ook allemaal dingen dat je kan doen met de blokken. Ik will eerst gewoon naar de blok indeling gaan wat hier kan ik de all bestaande blokken zien en deze aanpassen.
+Als je op structuur klikt krijg je hier ook allemaal dingen dat je kan doen met de blokken. Ik wil eerst gewoon naar de blok indeling gaan wat hier kan ik de all bestaande blokken zien en deze aanpassen.
 
 ![afbeelding](https://github.com/user-attachments/assets/6d6b6d62-98fc-47bb-b44b-75b2194eaee1)
 
-Hier kan je dus de indeling van je blokken zien je kan ook eenvoudig een blok plaatsen en de bestaande blokken instellen door het bijvoorbeeld uit te shakellen of te verwijderen. Als je op de knop zelf klikt. Ik heb de footer blok verwijdert en will graag zelf een maken. Ik kan makkelijk zelf een blok maken ik kan gewoon bij de footer op blok plaatsen klikken of ik kan terug naar de inhoud pagina gaan en daar zo een blok maken ik ga het gewoon doen bij de structuur pagina. 
+Hier kan je dus de indeling van je blokken zien je kan ook eenvoudig een blok plaatsen en de bestaande blokken instellen door het bijvoorbeeld uit te shakellen of te verwijderen. Als je op de knop zelf klikt. Ik heb de footer blok verwijdert en wil graag zelf een maken. Ik kan makkelijk zelf een blok maken ik kan gewoon bij de footer op blok plaatsen klikken of ik kan terug naar de inhoud pagina gaan en daar zo een blok maken ik ga het gewoon doen bij de structuur pagina. 
 
 ![afbeelding](https://github.com/user-attachments/assets/5135b9f8-2b83-4bcc-bef7-0830b525825c)
 
@@ -166,11 +166,11 @@ Ja ken hier gewoon op standaard blok klikken.
 
 ![afbeelding](https://github.com/user-attachments/assets/d38e4559-70a5-4059-9431-d43be712b320)
 
-Ik heb rap een klijn voorbeeld gegeven van een footer ik heb hier mijn email en gsm nummer in gezet zodat als een bedrijd dit zou bezoeken niet perse naar de cv moet gaan om mijn contact gegevens te zien.
+Ik heb rap een klein voorbeeld gegeven van een footer ik heb hier mijn email en gsm nummer in gezet zodat als een bedrijf dit zou bezoeken niet perse naar de cv moet gaan om mijn contact gegevens te zien.
 
 ![afbeelding](https://github.com/user-attachments/assets/6269ff5f-4fb7-44b4-887e-bbce040f9da5)
 
-Als je klaar bent en hebt opgeslagen kan je zien dat je de melding hebt gekregen dat je footer is gemaakt. Nu is er nog rap 1 ding dat ik wild doen en dat is aanvinken dat ik de titel niet will weergeven in de footer.
+Als je klaar bent en hebt opgeslagen kan je zien dat je de melding hebt gekregen dat je footer is gemaakt. Nu is er nog rap 1 ding dat ik wild doen en dat is aanvinken dat ik de titel niet wil weergeven in de footer.
 
 ![afbeelding](https://github.com/user-attachments/assets/ac0e440f-fdda-4500-91b9-1f65937a1f4d)
 
@@ -178,7 +178,7 @@ Als je dat hebt gedaan kan je zien dat als je terug naar de home pagina gaat de 
 
 ![afbeelding](https://github.com/user-attachments/assets/4006c2fa-143f-42d3-9313-6b29cea3e2d0)
 
-Je hebt mishien ook all gezien dat als je ergen over hovert je dit ziet.
+Je hebt mishien ook all gezien dat als je ergens over hovert je dit ziet.
 
 ![afbeelding](https://github.com/user-attachments/assets/923f4460-6f15-4ad6-9f19-4500788bd800)
 
@@ -191,15 +191,15 @@ Ik heb zowel het zoek formulier als de inlog verwijdert. Ook heb ik wat blokken 
 ### Uiterlijk
 ***
 
-In uiterlijk kan je all je geinstaleerde themas zien en deze ook aanpassen.
+In uiterlijk kan je all je geïnstalleerde thema's zien en deze ook aanpassen.
 
 ![afbeelding](https://github.com/user-attachments/assets/8ddacefa-9bbd-4847-bdb8-d45d1ce71e34)
 
-Voorlopig heb ik nog alleen dit. Als ik nu mijn thema will aanpassen kan ik op de instellingen knop duwen.
+Voorlopig heb ik nog alleen dit. Als ik nu mijn thema wil aanpassen kan ik op de instellingen knop duwen.
 
 ![afbeelding](https://github.com/user-attachments/assets/4cf1db7f-eebb-47b2-a923-aaf5d834df12)
 
-Hier kan je all de instellingen zien dat je kan aanpassen zoals bijvoorbeeld een logo maken kleur shema en ook pagina elementen tonen.
+Hier kan je all de instellingen zien dat je kan aanpassen zoals bijvoorbeeld een logo maken kleur schema en ook pagina elementen tonen.
 
 ![afbeelding](https://github.com/user-attachments/assets/7726404a-525e-42f4-b270-19e041688251)
 
@@ -214,16 +214,16 @@ In drupal zijn er heel wat volumes die geeinstaleerd zijn. Bij Uitbreiden kan je
 
 ![afbeelding](https://github.com/user-attachments/assets/8121ea9e-c39f-4477-b8b2-62755074bc6f)
 
-Ik heb dit volume geinstaleerd voor de layout van mijn site beter aan te kunnen passen en ik raad zeker aan dit ook te doen dit volume heb ik ook gebruikt in het structuur deel van de cv pagina. Ik heb ook het Field layout module geinstaleerd.
+Ik heb dit volume geinstaleerd voor de lay-out van mijn site beter aan te kunnen passen en ik raad zeker aan dit ook te doen dit volume heb ik ook gebruikt in het structuur deel van de cv pagina. Ik heb ook het Field lay-out module geinstaleerd.
 
 ### Pagina maken
 ***
 
-Nu we een beetje van alles hebben gezien hoop ik dat je een beetje beter overzicht hebt over hoe dat drupal werkt maar nu is het tijd door alles dat we gezien hebben door elkaar te mengen door de inhoud aan te passen van de pagina en dan ook te stylen achteraff
+Nu we een beetje van alles hebben gezien hoop ik dat je een beetje beter overzicht hebt over hoe dat drupal werkt maar nu is het tijd door alles dat we gezien hebben door elkaar te mengen door de inhoud aan te passen van de pagina en dan ook te stylen achteraf
 
 ![afbeelding](https://github.com/user-attachments/assets/feae6243-8b1b-4e6e-aeab-c76eb138ddde)
 
-Ik zouw nu graag mijn links willen bijwerken door de link naar mijn cv pagina toe tevoegen.
+Ik zou nu graag mijn links willen bijwerken door de link naar mijn cv pagina toe te voegen.
 
 ![afbeelding](https://github.com/user-attachments/assets/5db2120a-b278-4c43-9545-a49afb11583f)
 
@@ -231,7 +231,7 @@ Je kan dit makkelijk doen door op de link toevoegen knop te klikken.
 
 ![afbeelding](https://github.com/user-attachments/assets/39409454-6b35-4cf6-b38b-1037fba90547)
 
-Hier kan je het pad van je pagina geven en ook hoe je het wilt noemen. Als je te vreden bent met wat je hebt ingevuld kan je op opslaan klikken en kan je zien dat het er bij is gekomen bij de navigatie. Als je dan ap cv klikt zie je dat ik naar de cv pagina bent gebracht.
+Hier kan je het pad van je pagina geven en ook hoe je het wilt noemen. Als je te vrede bent met wat je hebt ingevuld kan je op opslaan klikken en kan je zien dat het er bij is gekomen bij de navigatie. Als je dan op cv klikt zie je dat ik naar de cv pagina bent gebracht.
 
 ![afbeelding](https://github.com/user-attachments/assets/9d60fd38-240b-4203-b6fb-ae7b12c683c0)
 
@@ -247,16 +247,16 @@ Ik heb rap wat inhoud toegevoegd over mijn cv en dan kan ik deze gaan opslaan nu
 
 ![afbeelding](https://github.com/user-attachments/assets/c3b441ee-d26e-495f-a6da-fecd24e33df9)
 
-Succesfol opgeslagen de pagina is gemaakt!! Aleen is het nu well een redelijk saaie pagina als dat ok is voor jouw all te beter maar als je net iets meer style wilt gaan we een beetje moeten refractoren. We gaan onze inhoud op splitsen in blokken. Als je naar structuur gaat en dan naar blokindeling kan je daar je blokken gaan maken door op blok plaatsen te duwen.
+Succesvol opgeslagen de pagina is gemaakt!! Alleen is het nu wel een redelijk saaie pagina als dat ok is voor jouw all te beter maar als je net iets meer style wilt gaan we een beetje moeten refractoren. We gaan onze inhoud op splitsen in blokken. Als je naar structuur gaat en dan naar blokindeling kan je daar je blokken gaan maken door op blok plaatsen te duwen.
 
 ![afbeelding](https://github.com/user-attachments/assets/a9964803-b18c-40ae-873c-a0fdeb05cef8)
 
-dan op standaartblok.
+dan op standaardblok.
 
 ![afbeelding](https://github.com/user-attachments/assets/61ad3110-b8c6-4199-a82a-bb7097fb76bb)
 
-Eens je een beshrijven hebt en blij bent met de inhoud van je blok kan je op "opslaan en instellen" klikken.
-Vergeet ook niet aan te geven op welke pagina je de blok wilt zien ik will het bijvoorbeeld aleen op de cv pagina.
+Eens je een beschrijven hebt en blij bent met de inhoud van je blok kan je op "opslaan en instellen" klikken.
+Vergeet ook niet aan te geven op welke pagina je de blok wilt zien ik wil het bijvoorbeeld alleen op de cv pagina.
 
 ![afbeelding](https://github.com/user-attachments/assets/19862c82-2075-4d53-bb49-952504516980)
 
@@ -264,19 +264,11 @@ Ik heb de blok opgeslagen in de zijbalk.
 
 ![afbeelding](https://github.com/user-attachments/assets/783104b2-03c4-4b67-aac8-e08304b65ea7)
 
-Stap 1 is aff!!
+Stap 1 is af!!
 
-Ik will graag ook een foto zodat de cv er meer profesioneel uitzien Alweer maak ik deze in de sidebalk. De stappen zijn hetzelvde als er boven aleen dezekeer plaats ik gewoon een foto.
+Ik wil graag ook een foto zodat de cv er meer professioneel uitzien Alweer maak ik deze in de sidebalk. De stappen zijn hetzelfde als er boven alleen deze keer plaats ik gewoon een foto.
 
 ![afbeelding](https://github.com/user-attachments/assets/32726ce0-15bc-4b5b-8c57-3031c381a915)
 
 Dit is all veel beter.
 
-
-
-
-
-
-
-### Eind resultaat en uitleg
-***
