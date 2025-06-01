@@ -272,11 +272,13 @@ Ik heb de blok opgeslagen in de zijbalk.
 
 ![afbeelding](https://github.com/user-attachments/assets/783104b2-03c4-4b67-aac8-e08304b65ea7)
 
-Stap 1 is af!!
-
 Ik wil graag ook een foto zodat de cv er meer professioneel uitzien Alweer maak ik deze in de sidebalk. De stappen zijn hetzelfde als er boven alleen deze keer plaats ik gewoon een foto.
 
 ![afbeelding](https://github.com/user-attachments/assets/32726ce0-15bc-4b5b-8c57-3031c381a915)
 
 Dit is all veel beter.
+
+Voor deze tutorial ga ik het hier laten maar weet wel dat je met drupal veel uitgebreider kan gaan dan wat ik hier getoond heb. Je kan je eigen thema's bijvoorbeeld maken en zou ik ook zeker aanraden als je een echte website wilt maken. Ook kan je modules gebruiken om meer in depth te gaan voor styling op jouw website.
+
+Meer over theming kan je op deze website vinden en raad ik zeker aan om is te bekijken https://drupalize.me/guide/frontend-theming.
 
