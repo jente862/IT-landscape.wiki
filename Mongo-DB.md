@@ -76,7 +76,6 @@ Als alles is geeinstalleerd zou je dit moeten zien.
 Dit nu ben je verbonden met MongoDB
 
 ## Docker comandos voor het beheren van je MongoDB container
-
 ***
 
 
@@ -105,6 +104,45 @@ Als je je database hebt geupdate kan het well is zijn dat he deze ook gaat wille
 ![afbeelding](https://github.com/user-attachments/assets/ae0b9deb-9a38-42ad-92bd-1733c7ce3813)
 
 in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers.
+
+* Back-ups maken
+
+Een back-up maken is handig voor als er iets mis gaat met je database maar ook als je iets miss hebt gedaan en terug wilt naar de laatste back-up kan dit handig zijn. Je kan makelijk een back-up met het volgend comando `docker exec jentecontainer mongodump --archive=/data/backup.gz --gzip
+` Wat dit doet regel per regel is.
+
+* `docker exec`
+
+Zorgt er voor dat je comandos binnenin je draainde container uit kan voeren.
+
+* `mongodump`
+
+mongodump is een tool van mongoDb dat er voor zorgt dat de back-up gemaakt word van je database.
+
+* `--archive=/data/jentedbbackup.gz`
+
+Hiermee geef je aan dat de back-up als één archiefbestand wordt gemaakt. Het bestand heet jentedbbackup.gz en wordt opgeslagen in de map /data binnen de container je kan dit natuurlijk aanpassen naar hoe je dat wilt.
+
+![afbeelding](https://github.com/user-attachments/assets/8ac40bba-076c-4f77-87ee-419a82eca656)
+
+
+* Back-up gebruiken
+
+Nu we een backup hebben gemaakt is het natuurlijk ook handig om te weten hoe je deze gebruikt we hebben 2 comands nodig `docker cp ./jentedbbackup.gz jentecontainer:/data/backup.gz` en `docker exec jentecontainer mongorestore --gzip --archive=/data/jentedbbackup.gz` We zullen beginnen bij het begin.
+
+* `docker cp ./jentedbbackup.gz jentecontainer:/data/jentedbbackup.gz`
+
+Wat dit doet is het kopieert het backupbestand jentedbbackup.gz vanaf je computer naar de map /data in je MongoDB-container jentecontainer.
+Dit plaatst het bestand in de container, maar zet de database nog niet terug daarvoor hebben we het volgende comand nodig
+
+* `docker exec jentecontainer mongorestore --gzip --archive=/data/jentedbbackup.gz`
+
+Wat dit net doet is het bestand dat we net hebben gepakt met `docker cp ./jentedbbackup.gz jentecontainer:/data/backup.gz` in onze container zetten zodat deze gebrukt kan worden. Eens deze comandos zijn uitgevoerd id jouw container zijn data aangepast.
+
+Dit commando pakt het backupbestand dat je net in de container hebt gezet en zet daarmee de MongoDB-database terug met het `mongorestore` regel.
+Na dit commando is je database hersteld naar het moment van de backup.
+
+![afbeelding](https://github.com/user-attachments/assets/c377f907-3c8f-48ab-b0e7-835c0f950870)
+
 
 *  toegang te krijgen tot de MongoDB shell in je container
 
@@ -142,15 +180,7 @@ Hier kan je informatie zien zoals de log ID, de port waarmee je conecteert, de v
 
 `test` hier kan je all je comands uitvoeren zoals queries op je database.
 
-
-## Basis beheer acties
-***
-
-
-???
-
 ## Docker volumes
-
 ***
 
 
