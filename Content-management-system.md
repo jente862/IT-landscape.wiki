@@ -89,6 +89,14 @@ Zo simpel is het om een website te krijgen met drupal als alles gelukt is zou je
 ### Handige bronnen als je vast zit
 ***
 
+Met drupal leren werken in niet zo simpel hier zijn een aantal bronnen om je opgang te helpen voor als je vast zit of problemen hebt.
+
+https://new.drupal.org/docs/drupal-cms Dit is de officieele website van drupal zelf
+
+https://drupalize.me/ Op drupalize kan je SUPER veel informatie vinden over drupal met uitgebreide tutorials die je kan volgen om makkelijk op gang te raken.
+
+https://drupal.stackexchange.com/ Dit is meer een qna achtige website waar je vragen over drupal kan stellen waar andere personen dan op kunnen antwoorden. Ik heb deze website niet gebruikt maar het is well is handig om er naar te kijken.
+
 ### Stap voor stap instructies voor het maken van de cv pagina
 ***
 
