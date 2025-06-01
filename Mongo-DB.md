@@ -81,7 +81,7 @@ Dit nu ben je verbonden met MongoDB
 
 Als je met docker werkt is het belangerijk dat je toch well de basis comandos kent omdat je zo vlot kunt werken comandos zoals je database opstarten. hertstarten, backup maken en afsluiten zijn een aantal voorbeelden van comandos die ik ga uitleggen
 
-* database(container) opstarten
+### database(container) opstarten
 
 als je met docker werkt kan je via de cli dit ingeven voor je database op te starten
 
@@ -89,7 +89,7 @@ als je met docker werkt kan je via de cli dit ingeven voor je database op te sta
 
 in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers. Je zou je container opnieuw in de lijst van actieve containers moeten zien staan.
 
-* database(container) afsluiten
+### database(container) afsluiten
 
 Een container aflsuiten is even simpel als een opstarten. Een container afsluiten doe je als volgt.
 
@@ -97,7 +97,7 @@ Een container aflsuiten is even simpel als een opstarten. Een container afsluite
 
 in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers. Jouw container zou hier niet in mogen staan.
 
-* database(container) herstarten
+### database(container) herstarten
 
 Als je je database hebt geupdate kan het well is zijn dat he deze ook gaat willen herstarten voor je updates te zien. dit doe je met het volgend command.
 
@@ -105,7 +105,7 @@ Als je je database hebt geupdate kan het well is zijn dat he deze ook gaat wille
 
 in plaats van jentedb geef je de naam in van jouw database. Als je de correcte naam hebt gegeven kan je het comando `docker ps` ingeven op je cli om een over zicht te krijgen van all je actieve containers.
 
-* Back-ups maken
+### Back-ups maken
 
 Een back-up maken is handig voor als er iets mis gaat met je database maar ook als je iets miss hebt gedaan en terug wilt naar de laatste back-up kan dit handig zijn. Je kan makelijk een back-up met het volgend comando `docker exec jentecontainer mongodump --archive=/data/backup.gz --gzip
 ` Wat dit doet regel per regel is.
@@ -125,7 +125,7 @@ Hiermee geef je aan dat de back-up als één archiefbestand wordt gemaakt. Het b
 ![afbeelding](https://github.com/user-attachments/assets/8ac40bba-076c-4f77-87ee-419a82eca656)
 
 
-* Back-up gebruiken
+### Back-up gebruiken
 
 Nu we een backup hebben gemaakt is het natuurlijk ook handig om te weten hoe je deze gebruikt we hebben 2 comands nodig `docker cp ./jentedbbackup.gz jentecontainer:/data/backup.gz` en `docker exec jentecontainer mongorestore --gzip --archive=/data/jentedbbackup.gz` We zullen beginnen bij het begin.
 
@@ -144,7 +144,7 @@ Na dit commando is je database hersteld naar het moment van de backup.
 ![afbeelding](https://github.com/user-attachments/assets/c377f907-3c8f-48ab-b0e7-835c0f950870)
 
 
-*  toegang te krijgen tot de MongoDB shell in je container
+###  toegang te krijgen tot de MongoDB shell in je container
 
 Je kan via de cli ook toegan krijgen en werken in je database zelf. je kan bijvoorbeeld queries uitvoeren. De mongoDB shell wordt ook wel mongosh genoemt.
 de command dat je uit moet voeren om hier in te graken is als volgt.
